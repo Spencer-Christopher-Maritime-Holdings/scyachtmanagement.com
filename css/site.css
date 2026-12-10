@@ -238,3 +238,4 @@ a.sisters>*:hover,.sisters a:hover{border-color:var(--red)}
 .review figcaption span{display:block;font-weight:400;color:#707070;font-size:13px}
 .gscore{font-size:15px;color:var(--char);margin-top:6px}.gscore b{color:var(--navy)}
 @media(max-width:1000px){.reviews{grid-template-columns:1fr 1fr}}@media(max-width:640px){.reviews{grid-template-columns:1fr}}
+.card .cardvid{aspect-ratio:16/10;object-fit:cover;width:100%;display:block}
