@@ -249,3 +249,8 @@ a.sisters>*:hover,.sisters a:hover{border-color:var(--red)}
 /* every service card the same height: room for 2-line title and 4-line text */
 .cards .card h3{min-height:2.7em;display:flex;align-items:flex-start}
 .cards .card p{min-height:6.6em}
+/* photo gallery page */
+.pgallery{columns:4 260px;column-gap:14px;margin-top:28px}
+.pgallery .pg{display:block;margin:0 0 14px;break-inside:avoid;border:1px solid var(--line)}
+.pgallery img{width:100%;height:auto;display:block;transition:opacity .2s}
+.pgallery .pg:hover img{opacity:.85}
