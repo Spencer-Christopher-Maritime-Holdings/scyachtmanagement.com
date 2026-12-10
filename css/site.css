@@ -246,3 +246,6 @@ a.sisters>*:hover,.sisters a:hover{border-color:var(--red)}
 .card p{flex:1}
 @media(max-width:1100px){.cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.cards{grid-template-columns:1fr}}
+/* every service card the same height: room for 2-line title and 4-line text */
+.cards .card h3{min-height:2.7em;display:flex;align-items:flex-start}
+.cards .card p{min-height:6.6em}
