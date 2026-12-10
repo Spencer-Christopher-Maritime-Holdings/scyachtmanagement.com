@@ -13,7 +13,7 @@ a{color:var(--red)}
 h1,h2{font-family:"Bebas Kai",Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.02;margin:.2em 0 .45em}
 h1{font-size:clamp(46px,7vw,92px)}
 h2{font-size:clamp(34px,4.2vw,54px)}
-h1 em,h2 em{font-style:italic;color:var(--red)}
+h1 em,h2 em{font-style:normal;color:var(--red)}
 .hero h1 em{color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:4px;text-underline-offset:8px}
 h3{font-size:19px;margin:.6em 0 .3em}
 .eyebrow{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--red);margin:0 0 6px;display:flex;align-items:center;gap:12px}
@@ -217,3 +217,15 @@ a.sisters>*:hover,.sisters a:hover{border-color:var(--red)}
 @media (max-width:900px){.glossary{grid-template-columns:1fr 1fr}}@media (max-width:560px){.glossary{grid-template-columns:1fr}}
 
 .vidwide video,.hero video{max-width:none}
+/* journal */
+.post h2{margin-top:40px}.post p,.post li{font-size:17px}
+.post .rates{margin:14px 0 24px}.post .rates td:last-child{font-weight:400;color:inherit;white-space:normal}
+.post .rates td:first-child{font-weight:700;color:var(--navy)}
+.answer{border-left:4px solid var(--red);background:#f3f5f9;padding:20px 24px;margin:0 0 30px}
+.answer p{margin:0;font-size:18px;color:var(--navy)}.answer .eyebrow{margin-bottom:8px;font-size:12px}
+.meta{font-size:12px;color:var(--grey);letter-spacing:.1em;text-transform:uppercase;margin:0 0 20px}
+.pull{border:1px solid var(--line);border-left:4px solid var(--navy);padding:16px 20px;background:#fff}
+.cathead{margin-top:54px}.cathead:first-of-type{margin-top:26px}
+.card .tagline2{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:16px 22px 0}
+.shopmark{display:block;text-align:center;text-decoration:none;color:var(--navy);font-weight:700}
+.shopmark img{width:min(340px,70%);height:auto;margin:0 auto 14px;display:block}
