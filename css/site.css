@@ -120,7 +120,7 @@ a.sisters>*:hover,.sisters a:hover{border-color:var(--red)}
 /* footer */
 .foot{background:#06162f;color:#c8d0de;padding:64px 0 20px;font-size:14px}
 .foot .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:36px}
-.foot h4{color:#fff;font:400 24px "Bebas Kai";letter-spacing:.05em;margin:0 0 10px}
+.foot .fh{color:#fff;font:400 24px "Bebas Kai";letter-spacing:.05em;margin:0 0 10px}
 .foot ul{list-style:none;padding:0;margin:0 0 18px}.foot li{padding:3px 0}
 .foot a{color:#fff;text-decoration:none}.foot a:hover{color:var(--tan)}
 .foot img{margin-bottom:12px;background:#fff;padding:8px 10px;box-sizing:content-box}
@@ -215,3 +215,5 @@ a.sisters>*:hover,.sisters a:hover{border-color:var(--red)}
 .glossary dt{font-weight:700;color:#0a2147;font-size:.95rem}
 .glossary dd{margin:2px 0 0;font-size:.9rem;color:#444}
 @media (max-width:900px){.glossary{grid-template-columns:1fr 1fr}}@media (max-width:560px){.glossary{grid-template-columns:1fr}}
+
+.vidwide video,.hero video{max-width:none}

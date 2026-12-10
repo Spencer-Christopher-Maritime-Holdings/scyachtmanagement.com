@@ -10,3 +10,26 @@
     location.href='mailto:info@scyachtmanagement.com?subject='+encodeURIComponent('Walk-through request: '+(f.vessel.value||f.name.value))+'&body='+encodeURIComponent(lines.join('\n'));
   });
 })();
+
+(function(){
+  // Reduced motion: no autoplaying video (also stops lazy videos from starting later)
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)');
+  function sync(on){if(!on)return;document.querySelectorAll('video[autoplay]').forEach(function(v){v.removeAttribute('autoplay');v.pause()})}
+  if(rm){sync(rm.matches);if(rm.addEventListener)rm.addEventListener('change',function(e){sync(e.matches)})}
+  // Lazy video: native where supported; otherwise hold the download until the video nears the viewport
+  var native=Object.prototype.hasOwnProperty.call(HTMLMediaElement.prototype,'loading');
+  if(native||!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es,o){es.forEach(function(e){
+    if(!e.isIntersecting)return;var v=e.target;
+    v.querySelectorAll('source[data-src]').forEach(function(x){x.src=x.dataset.src;delete x.dataset.src});
+    v.load();
+    if(v.dataset.autoplay&&!(rm&&rm.matches)){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}
+    o.unobserve(v);
+  })},{rootMargin:'200px 0px'});
+  document.querySelectorAll('video[loading="lazy"]').forEach(function(v){
+    if(v.hasAttribute('autoplay')){v.dataset.autoplay='1';v.removeAttribute('autoplay')}
+    v.pause();v.preload='none';
+    v.querySelectorAll('source[src]').forEach(function(x){x.dataset.src=x.getAttribute('src');x.removeAttribute('src')});
+    v.load();io.observe(v);
+  });
+})();
