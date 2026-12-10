@@ -11,7 +11,7 @@ a{color:var(--red)}
 .narrow{width:min(820px,92vw)}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px;z-index:99}
 h1,h2{font-family:"Bebas Kai",Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.02;margin:.2em 0 .45em}
-h1{font-size:clamp(46px,7vw,92px)}
+h1{font-size:clamp(36px,5.2vw,72px)}
 h2{font-size:clamp(34px,4.2vw,54px)}
 h1 em,h2 em{font-style:normal;color:var(--red)}
 .hero h1 em{color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:4px;text-underline-offset:8px}
