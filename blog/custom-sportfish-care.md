@@ -32,7 +32,7 @@ On a wood-cored hull, a weeping fitting or a cracked seam is how a small problem
 
 ## Our crews and these boats
 
-Custom, high-end sportfish are the boats we know best. Our detailers are Starke Certified Installers, trained in correction and [ceramic coating](https://scyachtmanagement.com/yacht-detailing/) on paint as well as gelcoat, and aluminum towers can take a nano-ceramic metal coating. Mechanical and electrical work is done by [diesel mechanics and ABYC-certified electricians](https://scyachtmanagement.com/yacht-maintenance-and-repair/).
+Custom sportfish are the boats we know best. Our detailers are Starke Certified Installers, trained in correction and [ceramic coating](https://scyachtmanagement.com/yacht-detailing/) on paint as well as gelcoat, and aluminum towers can take a nano-ceramic metal coating. Mechanical and electrical work is done by [diesel mechanics and ABYC-certified electricians](https://scyachtmanagement.com/yacht-maintenance-and-repair/).
 
 ## Questions owners ask
 
