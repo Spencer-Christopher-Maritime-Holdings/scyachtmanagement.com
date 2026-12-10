@@ -1,6 +1,6 @@
 # Choosing a Yacht Manager: Ten Questions to Ask
 
-Spencer Christopher Yacht Management · Ownership · Stuart · Updated 2026-12-09
+Spencer Christopher Yacht Management · Management and owners · Owner guide · Updated 2026-12-09
 
 Source: https://scyachtmanagement.com/blog/choosing-a-yacht-manager-ten-questions-to-ask/
 
@@ -18,3 +18,20 @@ A yacht manager has the keys to one of the most valuable things you own. These q
 10. **Can I speak with current clients?** A good manager will connect you.
 
 The right manager should make ownership simpler: fewer surprises, better records and a boat that is ready when you are.
+
+## Questions owners ask
+
+### What does a yacht management company do?
+
+A yacht management company keeps a vessel maintained, clean, documented and ready to use while the owner is away. At Spencer Christopher Yacht Management that means scheduled washes and inspections, mechanical and electrical service, detailing, parts ordering, vendor and yard coordination, hurricane preparation and a written record of every visit, handled under one point of contact in Stuart, Florida.
+
+### Are your electricians ABYC certified?
+
+Yes. Electrical work is done by ABYC-certified marine electricians, including electronics installation and DC and 110/220-volt AC systems.
+
+### Will you tell me before doing extra work?
+
+Yes. If we find anything problematic or costly during a job, we contact the owner with photos and a price before going further.
+
+---
+Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

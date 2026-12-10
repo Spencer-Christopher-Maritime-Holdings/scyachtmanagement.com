@@ -22,7 +22,7 @@ Source: https://scyachtmanagement.com/blog/how-often-to-wash-a-yacht-south-flori
 | Turnover | After offshore use | Salt neutralizing rinse, exhaust staining removed, livewells and fridges cleaned |
 | Heavy detail | After a yard period | Lockers emptied, inspected and organized; fine detail on exterior items |
 
-Current per-foot rates are on our [yacht washing page](https://scyachtmanagement.com/yacht-washing/).
+How washes are priced is covered on our [yacht washing page](https://scyachtmanagement.com/yacht-washing/).
 
 ## How a proper wash runs
 

@@ -14,7 +14,7 @@ Source: https://scyachtmanagement.com/blog/yacht-management-cost-florida/
 | Flat retainer | One monthly figure quoted for the vessel | How it was arrived at and when it changes |
 | Hourly | Time billed as it is spent | No set schedule unless you ask for one |
 
-## Our published rate
+## How we price it
 
 Our Standing Watch Program is priced by length overall (LOA) and quoted for each vessel after a walk-through, because every yacht's systems and schedule differ. Labor, parts and specialty work outside the program are billed separately and shown on the same monthly statement. Owners who prefer not to enroll can book any service on its own.
 

@@ -1,6 +1,6 @@
 # Managing a Sportfish Between Tournaments
 
-Spencer Christopher Yacht Management · Ownership · Stuart · Updated 2026-12-09
+Spencer Christopher Yacht Management · Management and owners · Owner guide · Updated 2026-12-09
 
 Source: https://scyachtmanagement.com/blog/managing-a-sportfish-between-tournaments/
 
@@ -27,3 +27,20 @@ A tournament sportfish works hard for a few days and then sits. That rhythm is h
 - Fuel, water, ice and tackle staged with the crew.
 
 Good tournament results start at the dock. A boat that is ready on time means the crew focuses on fishing, not on repairs.
+
+## Questions owners ask
+
+### How soon should a boat be washed after an offshore trip?
+
+As soon as she is back at the dock, and the same day if possible. Salt left on gelcoat, paint, glass and stainless etches in, fastest in direct sun. A turnover wash with a salt neutralizing rinse is the right wash after offshore use.
+
+### What is the difference between a maintenance, turnover and heavy detail wash?
+
+A maintenance wash is for a boat with light or no use: canvas off, pH-neutral wash, chamois dry, marks removed, vinyl treated, photos taken. A turnover wash adds a full salt neutralizing rinse and cleanup of engine exhaust after offshore use. A heavy detail wash follows a yard period: lockers emptied, inspected and organized, and fine detail work on all exterior items.
+
+### How often should the bottom be cleaned?
+
+Every three to five weeks on the Treasure Coast, depending on water temperature and where the boat is kept. Our divers clean the running gear and hull, check zincs and report what they find.
+
+---
+Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com
