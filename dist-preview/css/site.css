@@ -1,0 +1,232 @@
+@font-face{font-family:"Bebas Kai";src:url(../fonts/bebas-kai.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Montserrat;font-weight:400;src:url(../fonts/montserrat-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Montserrat;font-weight:700;src:url(../fonts/montserrat-700.woff2) format("woff2");font-display:swap}
+:root{--navy:#0a2147;--red:#be131e;--white:#fff;--grey:#707070;--tan:#c99672;--char:#333;--mist:#f4f5f8;--line:#d9dde5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.65 Montserrat,system-ui,sans-serif;color:var(--navy);background:#fff;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--red)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.narrow{width:min(820px,92vw)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px;z-index:99}
+h1,h2{font-family:"Bebas Kai",Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.02;margin:.2em 0 .45em}
+h1{font-size:clamp(46px,7vw,92px)}
+h2{font-size:clamp(34px,4.2vw,54px)}
+h1 em,h2 em{font-style:normal;color:var(--red)}
+.hero h1 em{color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:4px;text-underline-offset:8px}
+h3{font-size:19px;margin:.6em 0 .3em}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--red);margin:0 0 6px;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:34px;height:2px;background:currentColor}
+.eyebrow.light{color:#fff}
+.lead{font-size:19px;color:var(--char)}
+.note{font-size:14px;color:var(--grey)}
+/* top */
+.topbar{background:var(--navy);color:#fff;font-size:13px}
+.topbar .wrap{display:flex;gap:24px;justify-content:flex-end;padding:7px 0}
+.topbar a{color:#fff;font-weight:700;text-decoration:none}
+.brandbar{border-bottom:1px solid var(--line)}
+.brandbar .wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:20px}
+.logo img{width:172px;height:auto}
+.sisters-top{display:flex;gap:22px;margin-left:auto}
+.sister{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--grey);font-size:11px;letter-spacing:.06em;text-transform:uppercase;gap:4px;transition:transform .2s}
+.sister img{width:56px;height:44px;object-fit:contain}
+.sister:hover{transform:translateY(-2px);color:var(--navy)}
+.menu-btn{display:none;background:var(--navy);color:#fff;border:0;padding:10px 16px;font:700 13px Montserrat;letter-spacing:.12em;text-transform:uppercase}
+.mainnav{background:#fff;border-bottom:3px solid var(--navy);position:sticky;top:0;z-index:20}
+.mainnav .wrap{display:flex;align-items:center;justify-content:space-between}
+.mainnav ul{list-style:none;margin:0;padding:0;display:flex}
+.mainnav>.wrap>ul>li{position:relative}
+.mainnav a,.mainnav button{display:block;padding:15px 18px;font:700 13px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);text-decoration:none;background:none;border:0;cursor:pointer}
+.dd>button:after{content:" ▾";color:var(--red)}
+.dd ul{display:none;position:absolute;top:100%;left:0;background:#fff;min-width:270px;flex-direction:column;box-shadow:0 14px 30px rgba(10,33,71,.15);border-top:3px solid var(--red)}
+.dd:hover ul,.dd:focus-within ul,.dd.open ul{display:flex}
+.dd ul a{letter-spacing:.04em;text-transform:none;font-weight:400;font-size:15px;padding:11px 18px}
+.dd ul a:hover{background:var(--mist);color:var(--red)}
+/* buttons */
+.btn{display:inline-block;padding:14px 26px;background:var(--navy);color:#fff;text-decoration:none;font:700 13px Montserrat;letter-spacing:.14em;text-transform:uppercase;border:2px solid var(--navy);transition:.2s}
+.btn:hover{background:#fff;color:var(--navy)}
+.btn.red{background:var(--red);border-color:var(--red)}.btn.red:hover{background:#fff;color:var(--red)}
+.btn.ghost{background:transparent;border-color:#fff;color:#fff}.btn.ghost:hover{background:#fff;color:var(--navy)}
+.btn.ghost.dark{border-color:var(--navy);color:var(--navy)}
+.btn.small{padding:9px 16px;font-size:11px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+/* hero */
+.hero{position:relative;color:#fff;min-height:min(78vh,720px);display:flex;align-items:flex-end;background:var(--navy);overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.35)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,33,71,.25),rgba(10,33,71,.88))}
+.hero .wrap{position:relative;z-index:1;padding:70px 0 64px}
+.hero .sub{max-width:640px;font-size:19px}
+.hero.plain{min-height:auto;background:linear-gradient(115deg,var(--navy) 72%,var(--red) 72%,var(--red) 73.2%,var(--navy) 73.2%,var(--navy) 75%,#fff 75%,#fff 75.6%,var(--navy) 75.6%)}
+.hero.plain:after{display:none}.hero.plain .wrap{padding:60px 0 48px}
+.crumbs{font-size:13px;color:var(--grey);padding:14px 0}.crumbs a{color:var(--grey)}
+/* bands */
+.band{padding:84px 0}
+.band.alt{background:var(--mist)}
+.band.navy{background:var(--navy);color:#fff;padding:54px 0}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.split.rev{grid-template-columns:1fr 1.1fr}
+.framed{border:1px solid var(--line);box-shadow:18px 18px 0 var(--navy);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split.rev .framed{box-shadow:-18px 18px 0 var(--red)}
+ul.ticks{list-style:none;padding:0;margin:18px 0}
+ul.ticks li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid var(--line)}
+ul.ticks li:before{content:"";position:absolute;left:0;top:17px;width:14px;height:10px;background:var(--red);clip-path:polygon(0 0,100% 50%,0 100%)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:30px}
+.card{background:#fff;text-decoration:none;color:var(--navy);border:1px solid var(--line);padding:0 0 22px;position:relative;transition:.25s}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card h3,.card p,.card .go{padding:0 22px}.card p{color:var(--char);font-size:15px}
+.card .num{position:absolute;top:12px;left:12px;background:var(--red);color:#fff;font:400 24px "Bebas Kai";padding:4px 10px;z-index:1}
+.go{font-weight:700;font-size:13px;letter-spacing:.08em;color:var(--red);text-transform:uppercase}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(10,33,71,.14)}
+.price-row{display:flex;gap:18px;margin:18px 0}
+.price{border:2px solid var(--navy);padding:14px 20px;display:flex;gap:12px;align-items:center}
+.price b{font:400 52px/1 "Bebas Kai";color:var(--red)}.price span{font-size:13px;line-height:1.35}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{display:block;font:400 56px/1 "Bebas Kai";color:#fff}.stats span{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#c8d0de}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);padding:6px 12px;font-size:14px;background:#fff}
+.qa{border-bottom:1px solid var(--line);padding:4px 0}
+.qa summary{cursor:pointer;font-weight:700;padding:14px 30px 14px 0;list-style:none;position:relative}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:after{content:"+";position:absolute;right:4px;top:8px;font:400 30px "Bebas Kai";color:var(--red)}
+.qa[open] summary:after{content:"–"}
+.qa p{margin:0 0 16px;color:var(--char)}
+.more{margin-top:22px}
+.sisters{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:26px}
+.sisters>*{background:#fff;border:1px solid var(--line);padding:28px;text-decoration:none;color:var(--navy);text-align:center}
+.sisters img{height:90px;width:auto;margin:0 auto;object-fit:contain}
+.sisters p{color:var(--char);font-size:15px}
+a.sisters>*:hover,.sisters a:hover{border-color:var(--red)}
+.cta{background:var(--navy) url(../img/sportfish-bow-dusk-sm.webp) center/cover;color:#fff;position:relative}
+.cta:before{content:"";position:absolute;inset:0;background:rgba(10,33,71,.86)}
+.cta .wrap{position:relative}.cta h2 em{color:#fff}
+.rates{width:100%;border-collapse:collapse;background:#fff;margin-top:18px;font-size:15px}
+.rates th{background:var(--navy);color:#fff;text-align:left;padding:12px 14px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.rates td{padding:12px 14px;border-bottom:1px solid var(--line)}
+.rates td:last-child{font-weight:700;color:var(--red);white-space:nowrap}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;padding:12px 0 12px 58px;position:relative;border-bottom:1px solid var(--line)}
+.steps li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:6px;font:400 34px "Bebas Kai";color:var(--red)}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.team>div{border-top:3px solid var(--red);padding-top:6px}
+.role{color:var(--red);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin:0}
+.team p{font-size:15px}
+.form{background:var(--mist);padding:34px;display:grid;gap:14px}
+.form label{display:grid;gap:5px;font-size:13px;font-weight:700;letter-spacing:.06em}
+.form input,.form select,.form textarea{font:400 16px Montserrat;padding:12px;border:1px solid var(--line);background:#fff;color:var(--navy)}
+.form .two{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+.map iframe{width:100%;height:300px;border:0;margin-top:14px}
+.prose p{font-size:17px}
+/* footer */
+.foot{background:#06162f;color:#c8d0de;padding:64px 0 20px;font-size:14px}
+.foot .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:36px}
+.foot .fh{color:#fff;font:400 24px "Bebas Kai";letter-spacing:.05em;margin:0 0 10px}
+.foot ul{list-style:none;padding:0;margin:0 0 18px}.foot li{padding:3px 0}
+.foot a{color:#fff;text-decoration:none}.foot a:hover{color:var(--tan)}
+.foot img{margin-bottom:12px;background:#fff;padding:8px 10px;box-sizing:content-box}
+.legal{border-top:1px solid #1d3157;margin-top:40px;padding-top:18px;font-size:12px;color:#8e9ab0}
+@media (max-width:960px){
+ .split,.split.rev{grid-template-columns:1fr;gap:34px}
+ .cards,.sisters{grid-template-columns:1fr 1fr}
+ .stats{grid-template-columns:1fr 1fr}
+ .foot .cols{grid-template-columns:1fr 1fr}
+ .menu-btn{display:block}
+ .mainnav{display:none;position:static}.mainnav.open{display:block}
+ .mainnav .wrap{flex-direction:column;align-items:stretch;padding-bottom:16px}
+ .mainnav ul{flex-direction:column}
+ .dd ul{position:static;box-shadow:none;border:0;padding-left:12px}
+ .sisters-top .sister span{display:none}
+}
+@media (max-width:600px){
+ body{font-size:16px}
+ .cards,.sisters,.team,.foot .cols{grid-template-columns:1fr}
+ .band{padding:60px 0}
+ .topbar .wrap span:first-child{display:none}
+ .logo img{width:130px}.sisters-top{gap:10px}.sister img{width:40px;height:32px}
+ .price-row{flex-direction:column}
+ .rates{font-size:13px}.rates th,.rates td{padding:9px 8px}
+ .form .two{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.topbar .tag{margin-right:auto;font-family:"Bebas Kai";font-size:17px;letter-spacing:.08em}
+.tagline{font:400 clamp(30px,4vw,48px)/1 "Bebas Kai";color:#fff;text-align:center;padding-top:40px;letter-spacing:.04em}
+.life{background:#fff}
+.mosaic{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px;margin-top:28px}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic .m1{grid-row:span 2}.mosaic .m4{grid-column:span 2}
+.compare td:last-child{color:var(--navy);font-weight:400;white-space:normal}.compare td:nth-child(2){font-weight:700;color:var(--red)}
+.scroll{overflow-x:auto}
+@media (max-width:600px){.mosaic{grid-template-columns:1fr 1fr;grid-template-rows:180px 140px 140px}.mosaic .m1{grid-column:span 2;grid-row:auto}.mosaic .m4{grid-column:span 2}.topbar .tag{display:none}}
+@media (prefers-reduced-motion:reduce){.hero video{display:none}.hero{background:var(--navy) url(../img/offshore-sunrise-poster.webp) center/cover}}
+.mosaic .m4{object-position:center 80%}
+.report{background:#fff;border:1px solid var(--line);box-shadow:-18px 18px 0 var(--red);padding:28px 30px;font-size:15px}
+.rp-h{display:flex;justify-content:space-between;border-bottom:2px solid var(--navy);padding-bottom:10px;margin:0 0 12px;font:400 26px "Bebas Kai";letter-spacing:.04em}
+.rp-h span:last-child{font:700 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);align-self:center}
+.report dl{display:grid;grid-template-columns:90px 1fr;gap:4px 10px;margin:0 0 12px}.report dt{color:var(--grey)}.report dd{margin:0;font-weight:700}
+.rp{list-style:none;padding:0;margin:0}.rp li{padding:8px 0 8px 26px;border-top:1px solid var(--line);position:relative}
+.rp li:before{position:absolute;left:0;top:7px;font-weight:700}.rp .ok:before{content:"✓";color:var(--navy)}.rp .flag:before{content:"!";color:var(--red)}.rp .flag{color:var(--red)}
+.rp-f{margin:14px 0 0;font:400 20px "Bebas Kai";letter-spacing:.06em;color:var(--grey);text-align:right}
+.statlink{color:#fff;text-decoration:none}.statlink:hover span{color:#fff}
+.logo{display:flex;flex-direction:column;align-items:center;text-decoration:none;gap:6px}
+.logo .est{font:400 15px "Bebas Kai";letter-spacing:.22em;color:var(--grey)}
+.lead.light{color:#dfe5ee}.why ul.ticks li{border-color:#1d3157;color:#fff}.why h2 em{color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:6px}
+.vidwide{margin-top:28px;aspect-ratio:21/9;overflow:hidden;background:var(--navy)}.vidwide video{width:100%;height:100%;object-fit:cover;display:block}
+.builders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 48px;margin-top:24px}
+.builders h3{font:400 24px "Bebas Kai";letter-spacing:.05em;color:var(--red);border-bottom:2px solid var(--navy);padding-bottom:6px;margin:16px 0 8px}
+.blist{line-height:1.9;color:var(--char);font-size:15px}
+@media (max-width:700px){.builders{grid-template-columns:1fr}.vidwide{aspect-ratio:16/9}}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}.duo img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.socials{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.socials a{border:1px solid #2a4373;padding:20px;color:#fff;text-decoration:none;display:flex;flex-direction:column;gap:4px;transition:.2s}
+.socials b{font:400 28px "Bebas Kai";letter-spacing:.05em}.socials span{font-size:13px;color:#c8d0de;overflow-wrap:anywhere}
+.socials a:hover{background:var(--red);border-color:var(--red)}
+@media (max-width:800px){.socials{grid-template-columns:1fr 1fr}}
+.spec h2 em{color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:6px}
+.spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:18px}.spec-grid h3{font:400 30px "Bebas Kai";letter-spacing:.04em;color:#fff;border-bottom:2px solid var(--red);padding-bottom:8px}.spec-grid p{color:#dfe5ee}
+@media (max-width:800px){.spec-grid{grid-template-columns:1fr}}
+.linzey{border-top:3px solid var(--red);margin-top:26px;padding-top:6px}.linzey p{font-size:15px}
+.framed.tall{aspect-ratio:3/4;object-position:center 40%}
+.spec-pics{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}.spec-pics img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}.gallery img{aspect-ratio:4/3;object-fit:cover;width:100%}
+@media (max-width:700px){.gallery{grid-template-columns:1fr 1fr}.spec-pics{grid-template-columns:1fr}}
+.spec-pics.three{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:700px){.spec-pics.three{grid-template-columns:1fr}}
+.buildbanner{margin:22px 0 6px}.buildbanner img{width:100%;aspect-ratio:21/8;object-fit:cover;object-position:center 55%}
+/* brand-kit motifs: diagonal stripes (BannerRatio) + burgee pattern */
+.hero.plain{background:linear-gradient(115deg,var(--navy) 0 64%,var(--red) 64% 70%,var(--navy) 70% 74%,var(--red) 74% 77%,var(--navy) 77%)}
+.foot{position:relative;padding-top:110px}
+.foot:before{content:"";position:absolute;left:0;right:0;top:0;height:64px;background:#fff url(../img/burgee-pattern.png) repeat-x 0 -8px/260px auto}
+@media (max-width:600px){.hero.plain{background:linear-gradient(115deg,var(--navy) 0 78%,var(--red) 78% 84%,var(--navy) 84% 88%,var(--red) 88% 91%,var(--navy) 91%)}}
+.cert{display:flex;align-items:center;gap:18px;margin:22px 0 6px;padding:14px 18px;border-left:3px solid #be131e;background:#f4f5f8}
+.cert img{width:72px;height:auto;flex:none}
+.cert p{margin:0;font-size:.95rem;color:#0a2147}
+.navy .cert{background:rgba(255,255,255,.06)}.navy .cert p{color:#fff}
+.certbig{display:flex;justify-content:center}.certbig img{width:min(240px,60%);height:auto;filter:drop-shadow(0 10px 24px rgba(0,0,0,.45))}
+.navy .lead{color:rgba(255,255,255,.88)}
+.navy .btns .btn:not(.ghost){background:#be131e;color:#fff;border-color:#be131e}
+.gallery.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.gallery.four{grid-template-columns:1fr 1fr}}
+.foot .vob{width:80px;height:auto;margin:0 0 14px;background:#fff;padding:8px;border-radius:2px}
+.dodont{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:22px 0}
+.dodont h3{margin:0 0 6px}
+@media (max-width:760px){.dodont{grid-template-columns:1fr}}
+.glossary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin:24px 0 0}
+.glossary div{padding:12px 0;border-bottom:1px solid #dfe2e8}
+.glossary dt{font-weight:700;color:#0a2147;font-size:.95rem}
+.glossary dd{margin:2px 0 0;font-size:.9rem;color:#444}
+@media (max-width:900px){.glossary{grid-template-columns:1fr 1fr}}@media (max-width:560px){.glossary{grid-template-columns:1fr}}
+
+.vidwide video,.hero video{max-width:none}
+/* journal */
+.post h2{margin-top:40px}.post p,.post li{font-size:17px}
+.post .rates{margin:14px 0 24px}.post .rates td:last-child{font-weight:400;color:inherit;white-space:normal}
+.post .rates td:first-child{font-weight:700;color:var(--navy)}
+.answer{border-left:4px solid var(--red);background:#f3f5f9;padding:20px 24px;margin:0 0 30px}
+.answer p{margin:0;font-size:18px;color:var(--navy)}.answer .eyebrow{margin-bottom:8px;font-size:12px}
+.meta{font-size:12px;color:var(--grey);letter-spacing:.1em;text-transform:uppercase;margin:0 0 20px}
+.pull{border:1px solid var(--line);border-left:4px solid var(--navy);padding:16px 20px;background:#fff}
+.cathead{margin-top:54px}.cathead:first-of-type{margin-top:26px}
+.card .tagline2{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:16px 22px 0}
+.shopmark{display:block;text-align:center;text-decoration:none;color:var(--navy);font-weight:700}
+.shopmark img{width:min(340px,70%);height:auto;margin:0 auto 14px;display:block}
+.rates.text td:last-child{font-weight:400;color:inherit;white-space:normal}
