@@ -52,7 +52,7 @@ The owner, or whoever the owner names: a house manager, family office or captain
 
 ### How much does yacht management cost in Stuart, Florida?
 
-Our Standing Watch Program is priced by length overall (LOA): $10 per foot per month for yachts 30 to 80 feet and $15 per foot per month for yachts 80 to 150 feet. Labor, parts and specialty work outside the program are billed at our published rates. Owners who prefer not to enroll can book any service on its own.
+Our Standing Watch Program is priced by length overall (LOA) and quoted for each vessel after a walk-through, because every yacht's systems and schedule differ. Labor, parts and specialty work outside the program are billed separately and shown on the same monthly statement. Owners who prefer not to enroll can book any service on its own.
 
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

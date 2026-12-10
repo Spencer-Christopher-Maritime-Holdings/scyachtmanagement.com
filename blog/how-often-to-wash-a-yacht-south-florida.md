@@ -49,9 +49,9 @@ A crew aboard every two weeks also sees the boat. Loose lines, chafe, a tripped 
 
 Every two weeks is our standard for a vessel kept in salt water on the Treasure Coast. Salt, sun and bird traffic break down gelcoat, canvas, vinyl and stainless quickly. Boats used offshore should get a turnover wash after each trip to neutralize salt.
 
-### What does a yacht wash cost per foot?
+### How is a yacht wash priced?
 
-For vessels under 50 feet LOA on a two-week schedule: maintenance wash from $4.50 per foot, turnover wash from $5.50 per foot and heavy detail wash from $6.00 per foot. Vessels 50 to 70 feet add $1.00 per foot, a marlin or tuna tower adds $50, and vessels over 70 feet are quoted.
+Wash pricing is set by length overall (LOA), the type of wash and how often the boat is washed; towers, tenders and larger yachts are factored in. We quote each vessel after a walk-through and confirm the rate in writing before the first wash.
 
 ### Does a boat that is not used still need washing?
 
