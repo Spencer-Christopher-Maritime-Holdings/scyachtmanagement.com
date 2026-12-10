@@ -230,3 +230,11 @@ a.sisters>*:hover,.sisters a:hover{border-color:var(--red)}
 .shopmark{display:block;text-align:center;text-decoration:none;color:var(--navy);font-weight:700}
 .shopmark img{width:min(340px,70%);height:auto;margin:0 auto 14px;display:block}
 .rates.text td:last-child{font-weight:400;color:inherit;white-space:normal}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:30px}
+.review{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);padding:26px 24px;margin:0;display:flex;flex-direction:column}
+.review .stars{color:var(--red);letter-spacing:3px;font-size:18px;margin:0 0 10px}
+.review blockquote{margin:0 0 16px;color:var(--char);font-size:15px;line-height:1.6;flex:1}
+.review figcaption{font-weight:700;color:var(--navy);font-size:14px}
+.review figcaption span{display:block;font-weight:400;color:#707070;font-size:13px}
+.gscore{font-size:15px;color:var(--char);margin-top:6px}.gscore b{color:var(--navy)}
+@media(max-width:1000px){.reviews{grid-template-columns:1fr 1fr}}@media(max-width:640px){.reviews{grid-template-columns:1fr}}
