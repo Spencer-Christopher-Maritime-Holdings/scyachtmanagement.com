@@ -254,3 +254,10 @@ a.sisters>*:hover,.sisters a:hover{border-color:var(--red)}
 .pgallery .pg{display:block;margin:0 0 14px;break-inside:avoid;border:1px solid var(--line)}
 .pgallery img{width:100%;height:auto;display:block;transition:opacity .2s}
 .pgallery .pg:hover img{opacity:.85}
+
+/* Sister-company burgee row, very bottom of footer */
+.foot .foot-sisters{border-top:1px solid rgba(255,255,255,.15);margin-top:18px;padding-top:18px;text-align:center}
+.foot .sister-row{display:flex;flex-wrap:wrap;justify-content:center;gap:40px;margin-top:10px}
+.foot .sister-row a{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;text-align:left}
+.foot .sister-row img{height:56px;width:auto}
+.foot .sister-row small{opacity:.75}
