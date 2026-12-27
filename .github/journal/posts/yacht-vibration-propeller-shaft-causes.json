@@ -1,0 +1,47 @@
+{
+ "q": "Why is she shaking?",
+ "slug": "yacht-vibration-propeller-shaft-causes",
+ "title": "Yacht Vibration: What Props, Shafts and Struts Tell You",
+ "h1": "Yacht Vibration: *What Props, Shafts and Struts Tell You*",
+ "short": "Yacht vibration",
+ "desc": "A new vibration is a message. How to describe when it happens, what it points to, from prop to engine mount, and when to slow down and haul out.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "drydock-running-gear",
+ "alt": "In the yard under a yacht's running gear",
+ "answer": "If a yacht starts to vibrate, slow down until it stops, look in the bilge and find out what changed. Most sudden vibration comes from the propeller: a rope, a ding or growth. Vibration that has crept up over months is more likely a worn bearing, soft engine mounts or a coupling out of line. Note the speed and engine rpm at which it starts, because that is what the yard will ask.",
+ "md": "## First, make her safe\n1. Bring both engines back until she runs smoothly.\n2. Send someone to look at the shaft seals and the bilge. A shaking shaft can open a seal.\n3. Try one engine at a time in gear, at low speed, to find the side.\n4. If she only shakes under one engine, come home on the other.\nDo not push through it to make the inlet on time. A bent shaft that turns for an hour can take the bearing, the seal and the gear with it.\n## What the timing tells you\n| When it happens | Look here first |\n| Right after a bump or in weedy water | Propeller: bent blade, rope, line cutter jammed |\n| At one narrow band of rpm | Mounts, or a panel or pipe that hums in tune |\n| Grows with speed, all the way up | Propeller or shaft |\n| Only in gear, even at idle | Coupling, shaft, bearing |\n| In neutral as well | Engine or its mounts, not the running gear |\n| Came on over a season | Growth, worn bearing, tired mounts |\n| Shakes the wheel, not the deck | Rudder, or a blade passing close to it |\n## Start with the cheap answers\nBarnacles on a propeller act like bent blades. A diver can clean, look, photograph and feel for play in the shaft in one visit, before anyone books a lift. Ask for:\n- Photos of every blade, front and back.\n- Play at each strut bearing, measured, not guessed.\n- Zincs, and whether one is loose. A loose shaft zinc is a noisy little hammer.\n- Rope or fishing line behind the propeller. Line works its way into seals.\n## If she has to come out\nThe yard will want to know when it started, on which side and at what rpm. In the slings and on the stands they can check blade pitch, shaft run-out, bearing wear and strut alignment. Engine alignment is checked again afloat, because a hull changes shape a little on stands.\nHave both propellers measured, not only the one with the dent. A pair that is slightly mismatched will never feel right.\n## After the repair\nRun her over the same course at the same rpm and compare. Write down speed, rpm, load and temperatures. Those numbers are your baseline for the next time.\n## Spares worth owning\nA matched spare set of propellers turns weeks of waiting into a day in the slings, if you run where the bottom comes up quickly.\nOur [dive team](L:yacht-bottom-cleaning) sends a written report after each dive, with the running gear included. Haul-outs and alignment are coordinated through [maintenance and repair](L:yacht-maintenance-and-repair).",
+ "faqs": [
+  [
+   "Why does my yacht vibrate at a certain rpm?",
+   "A narrow band usually points to something that hums in tune with the engine, such as a mount, an exhaust hanger or a loose panel. If it grows steadily with speed instead, look at the propeller and shaft."
+  ],
+  [
+   "Can barnacles cause a boat to vibrate?",
+   "Yes. Growth on a propeller upsets its balance and its bite, much as a bent blade does. A dive cleaning is the first and least costly thing to try."
+  ],
+  [
+   "Is it safe to keep running with a vibration?",
+   "Slow down to where it stops and check the shaft seals and bilge. Running on at speed can damage the bearing, the seal and the gear. If it does not go away at low speed, stop that engine."
+  ]
+ ],
+ "svc": [
+  [
+   "yacht-bottom-cleaning",
+   "Dive and bottom cleaning",
+   "Scheduled hull cleaning, zinc changes and running gear inspection by divers in Stuart, Jupiter and Palm Beach. A written diver report after every dive."
+  ],
+  [
+   "yacht-maintenance-and-repair",
+   "Maintenance and repair",
+   "Diesel mechanics, ABYC electrical, A/C and refrigeration, shipwright and fiberglass work."
+  ],
+  [
+   "marine-diesel-service",
+   "Diesel and generators",
+   "Marine diesel and generator service aboard your yacht in Stuart, Jupiter and Palm Beach: scheduled service, oil sampling, troubleshooting and repowers."
+  ]
+ ],
+ "w": 960,
+ "h": 720
+}

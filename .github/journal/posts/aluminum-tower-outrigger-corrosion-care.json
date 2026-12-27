@@ -1,0 +1,47 @@
+{
+ "q": "Is the tower corroding?",
+ "slug": "aluminum-tower-outrigger-corrosion-care",
+ "title": "Aluminum Towers and Outriggers: Stopping the Corrosion",
+ "h1": "Aluminum Towers and Outriggers: *Stopping the Corrosion*",
+ "short": "Tower and outrigger care",
+ "desc": "White powder, bubbling paint and pitted welds on a sportfish tower start with trapped salt. Where to look, how to wash it and when to call a welder.",
+ "cat": "Finish and detailing",
+ "area": "All areas",
+ "img": "tower-helm-view",
+ "alt": "View from the tower helm down to the bow at the dock",
+ "answer": "Aluminum corrodes where salt water sits, mostly under fittings and wherever stainless screws go into it. Look for white powder, bubbles under paint and pits near welds. Rinse the whole tower after every trip, not only the parts you can reach from the deck, keep wax or sealant on it, and bed stainless hardware so the two metals do not touch.",
+ "md": "## Two metals and a drop of salt water\nPut stainless and aluminum together, add salt water, and the aluminum gives way. That is why the trouble starts at screws, light bases, radar mounts and hinge plates, and hardly ever in the middle of a clean pipe.\nAnodized aluminum has a hard skin that protects it. Painted aluminum has paint. In both cases the damage begins where that skin was drilled, scratched or rubbed through.\n## Reading the signs\n| You see | It means |\n| White chalky powder at a screw | Active corrosion under the fitting |\n| A bubble in the paint | Corrosion spreading underneath. It is wider than the bubble |\n| Small pits in anodized pipe | Salt left to sit. Cosmetic at first |\n| A line or crack at a weld | Structure. Keep people off the tower until it is looked at |\n| Rust streaks | A stainless or steel fastener, not the aluminum |\n## Where nobody looks\n- The underside of the tower belly band and the hardtop frame.\n- Inside pipe ends that have lost their plugs.\n- Drain holes. A blocked one keeps salt water inside the leg.\n- Under canvas lashings and foam padding.\n- Outrigger bases, and the point where the pole rests when it is laid in.\n- Behind antenna mounts and spreader lights.\n## The wash that reaches it\n1. Start at the top and let the water run down through everything.\n2. Use soap and a mitt, not only a hose. Dry salt holds on.\n3. Get under the belly band, the helm pod and the buggy top.\n4. Rinse again and dry what you can reach.\n5. Wax or seal the pipe two or three times a year, more often on a boat that fishes hard.\nDo not use acid wheel cleaners, steel wool or harsh compounds. They take off the protection you are trying to keep.\n## Hardware done right\nWhen anything is fitted to a tower, the holes should be treated, the screws bedded in a barrier compound and a thin isolating pad put under the base. It takes an extra half hour. Skipping it usually costs a repaint.\nIf you are adding a camera, a light or an antenna, ask how it will be isolated before the first hole is drilled.\n## Outriggers\n- Rinse the poles inside and out if the ends open.\n- Slide each section now and then, or they weld themselves together with salt.\n- Look at halyards, pulleys and the locking pins at the same time.\n- Support them properly at speed. A pole that slaps wears through at its base.\n## Before a coating\nCeramic coating and fresh wax both seal in what is under them. Corrosion has to be cleaned out and treated first.\nOur [wash crews](L:yacht-washing) work the tower as well as the hull, and [detailing](L:yacht-detailing) polishes and seals pipework. If you see a crack, stay off it and send us a photo. For stainless, read [tea staining and how to stop it](L:blog/stainless-steel-tea-staining-yacht).",
+ "faqs": [
+  [
+   "What is the white powder on my boat's tower?",
+   "It is aluminum corrosion, usually where a stainless screw or fitting meets the pipe and salt water has been trapped. Clean it back, treat it and re-bed the fitting so the metals do not touch."
+  ],
+  [
+   "How do you protect an anodized aluminum tower?",
+   "Wash it with soap after each trip, rinse from the top down, dry it, and keep a wax or sealant on the pipe. Avoid acid cleaners and abrasive pads, which remove the anodized layer."
+  ],
+  [
+   "Is a crack in a tower weld dangerous?",
+   "Treat it as dangerous. Keep people off the tower and have a qualified marine welder look at it before the boat goes out again."
+  ]
+ ],
+ "svc": [
+  [
+   "yacht-washing",
+   "Yacht washing",
+   "Maintenance, turnover and heavy detail washes on a two-week schedule, with photos every visit."
+  ],
+  [
+   "yacht-detailing",
+   "Yacht detailing",
+   "Compound, wax and ceramic coating, teak and brightwork, interiors, canvas and isinglass."
+  ],
+  [
+   "custom-sportfish-management",
+   "Custom sportfish",
+   "Yacht management for custom sportfish in Stuart, Jupiter and Palm Beach: cold-molded hulls, paint, teak, towers, diesels, tournaments and yard periods."
+  ]
+ ],
+ "w": 1800,
+ "h": 2400
+}

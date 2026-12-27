@@ -1,0 +1,47 @@
+{
+ "q": "A cold front is coming. What do I do?",
+ "slug": "cold-front-dock-lines-south-florida",
+ "title": "Cold Fronts in South Florida: Getting a Yacht Ready",
+ "h1": "Cold Fronts in South Florida: *Getting a Yacht Ready*",
+ "short": "Cold fronts at the dock",
+ "desc": "Winter cold fronts swing the wind right round a yacht at her dock. How to read the sequence, set lines and fenders, and check her afterward.",
+ "cat": "Storm season",
+ "area": "All areas",
+ "img": "sportfish-storm-light",
+ "alt": "Sportfish running under a dark evening sky",
+ "answer": "A winter front turns the wind through half the compass in a day. It usually blows from the south and southwest ahead of the front, then swings northwest and north behind it, often stronger. Set lines and fenders for the wind that is coming, not the one that is blowing, and look at the boat again after the shift.",
+ "md": "## The usual sequence\n| Stage | Wind, as a rule | What it does at the dock |\n| Day before | South to southwest, building | The boat may lie off her fenders and look fine |\n| Front passes | Gusts, a line of rain, a quick shift | She changes sides within minutes |\n| Day after | Northwest to north, then northeast | Steady load on lines that were slack yesterday |\nEach front has its own timing. The marine forecast for your zone gives you the hours, and it is worth reading twice on the day.\n## Look at your own dock first\nA slip that is quiet all summer can be the worst on the river in a north wind. Ask where the longest open water lies. On a wide stretch of the St. Lucie or the Indian River, a north or northwest wind has room to build a chop, and it arrives on the side you did not think about.\n## Before the shift\n1. Double the lines that will carry the load after the wind turns, usually the ones to the north side.\n2. Add chafe gear wherever a line touches a chock, a rail or a piling.\n3. Move fenders to the new side. A fender on the wrong side is luggage.\n4. Lead long spring lines, so she can rise and fall without sawing back and forth.\n5. Take down the enclosure curtains or fasten every one of them. A half-closed curtain tears itself out.\n6. Lower outriggers and antennas if there is a dock roof or another boat close by.\n7. Clear the cockpit and check that the drains run.\n## Cold matters too\nCold nights are short here, but they still show you things. Batteries that were weak in October fail in January. Damp air condenses on cold glass and hull sides, so leave the dehumidifier on. If you heat the cabin with the reverse cycle, look at the strainer first, since it needs seawater flow as much as cooling does.\n## After it has gone through\n- Walk the dock and look at every line where it bends.\n- Check the topsides at fender height for scuffs and grit.\n- Look in the bilge. Driven rain finds seams that ordinary rain does not.\n- Rinse. North wind over open water carries salt.\n## Fronts are not hurricanes\nYou do not haul out for a cold front. You do want somebody to walk the dock before it and after it. Several fronts in a month will wear through a line that looked new at Christmas.\nIf you are out of town, our [Standing Overwatch](L:standing-overwatch-program) visits cover lines, chafe gear and fenders. For fender placement, see [fenders, not bumpers](L:blog/fenders-dock-lines-chafe).",
+ "faqs": [
+  [
+   "Which way does the wind blow behind a cold front in Florida?",
+   "As a rule it swings from the south or southwest to the northwest and north as the front passes, then eases round to the northeast. The marine forecast for your zone gives the timing."
+  ],
+  [
+   "Should I double my dock lines for a cold front?",
+   "Double the ones that will take the load after the wind shifts, and put chafe gear on them. Doubling only the lines that are tight today is the common mistake."
+  ],
+  [
+   "Do I need to haul my yacht out for a winter storm in Florida?",
+   "Not for an ordinary cold front. Good lines, fenders on the right side and a check before and after are enough at most docks. An exposed dock may call for moving to a quieter slip."
+  ]
+ ],
+ "svc": [
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "hurricane-preparation",
+   "Hurricane preparation",
+   "Written storm plans, high-wind response and captain-and-crew haul-out runs."
+  ],
+  [
+   "absentee-owner-yacht-management",
+   "Absentee owners",
+   "Yacht management for owners who live elsewhere. Scheduled visits, washes, dive service, repairs and storm plans in Martin and Palm Beach counties."
+  ]
+ ],
+ "w": 1500,
+ "h": 1894
+}

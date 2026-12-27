@@ -1,0 +1,47 @@
+{
+ "q": "Is my fuel clean?",
+ "slug": "yacht-diesel-fuel-water-contamination",
+ "title": "Clean Diesel: Keeping Water and Growth Out of the Tanks",
+ "h1": "Clean Diesel: *Keeping Water and Growth Out of the Tanks*",
+ "short": "Clean diesel fuel",
+ "desc": "Water in a yacht's diesel tanks feeds growth that clogs filters at the worst moment. How it gets in, how to spot it and what to do about it.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "scarborough-72-engine-room",
+ "alt": "Twin diesels and fuel filters in the engine room of a custom sportfish",
+ "answer": "Most diesel trouble on a yacht is water trouble. Water settles at the bottom of the tank, and microbes grow where it meets the fuel. Then a rough day stirs it all into the filters. Keep water out through good deck seals and careful fueling, check the filter bowls at every visit, use the fuel you buy, and treat growth early.",
+ "md": "## How water gets in\n- A tired O-ring on the deck fill, with every wash and every rain.\n- A vent that dips or faces the spray.\n- Condensation, when humid air breathes in and out of a part-empty tank.\n- A bad load from a dock that sells little diesel.\nChevron's technical guide to diesel fuel makes the same point about storage: most microbes need free water, so growth is worst where water and fuel meet, and tanks that stand still are the best place for it. A yacht that moves six times a year is a tank standing still.\n## What it looks like\n| Where | Sign |\n| Filter bowl | A clear or cloudy layer at the bottom, dark specks |\n| Filter element | Black or brown slime, not dry soot |\n| Vacuum gauge on the filter | Needle creeping up from one trip to the next |\n| Engine | Drops rpm under load, picks up when throttled back |\n| Smell | Sour, unlike fresh diesel |\n## At every visit\n1. Shine a light through the bowls.\n2. Drain a little from the bottom into a clear jar and let it stand.\n3. Read the vacuum gauge with the engine under load, if there is one, and log it.\n4. Look at the deck fill O-rings. They cost almost nothing.\n## At the fuel dock\n- Use a busy dock. Fuel that moves quickly stays clean.\n- Wipe round the fill before you open it.\n- If you are unsure, take a sample in a jar before you fill.\n- Rinse the deck afterward, with the cap closed and tight.\n- Write down gallons, place and date. If there is a problem, that line is your evidence.\n## Full or empty?\nFull tanks leave less room for damp air, which argues for topping up before a long rest. Old fuel is a problem of its own, which argues against carrying a year's supply. For most owners the sensible middle is to leave her reasonably full for a month or two and to burn and replace fuel through the year.\n## If there is growth\nStopping it is a job in the right order:\n1. Get the water out. Without it the rest will not last.\n2. Treat with a biocide made for diesel, at the dose on the label. It is a poison, so wear gloves.\n3. Expect the filters to clog for a while as dead growth comes loose. Carry plenty.\n4. If it is bad, have the fuel polished and the tank opened and cleaned.\nAdditives that promise to make water disappear only move it along to the injectors, and modern injectors do not forgive it.\n## Before rough water\nTanks give up their dirt in a seaway. Before the first winter trip, start with new elements and carry two complete sets with the wrench beside them. Practice a change once at the dock. It is a different job in a six-foot sea.\nOur [diesel mechanics](L:marine-diesel-service) change filters, sample fuel and oil, and arrange polishing when it is needed.",
+ "faqs": [
+  [
+   "How do I know if there is water in my diesel?",
+   "Look at the filter bowls with a light, or drain some fuel from the bottom into a clear jar and let it stand. Water settles in a layer under the fuel. Slime or dark specks mean that something is growing in it."
+  ],
+  [
+   "Should I leave my boat's diesel tanks full or empty?",
+   "Reasonably full, for a boat that sits a month or two, because less damp air gets in. Do not store the same fuel for a year. Burn some and replace it."
+  ],
+  [
+   "Why does my diesel lose power in rough seas?",
+   "Often the filters. Rough water stirs up sediment and water from the bottom of the tank and chokes the elements. Change them, find out what was in them and treat the cause."
+  ]
+ ],
+ "svc": [
+  [
+   "marine-diesel-service",
+   "Diesel and generators",
+   "Marine diesel and generator service aboard your yacht in Stuart, Jupiter and Palm Beach: scheduled service, oil sampling, troubleshooting and repowers."
+  ],
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "custom-sportfish-management",
+   "Custom sportfish",
+   "Yacht management for custom sportfish in Stuart, Jupiter and Palm Beach: cold-molded hulls, paint, teak, towers, diesels, tournaments and yard periods."
+  ]
+ ],
+ "w": 1264,
+ "h": 908
+}

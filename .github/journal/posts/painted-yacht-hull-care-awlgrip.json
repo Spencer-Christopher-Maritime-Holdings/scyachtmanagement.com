@@ -1,0 +1,47 @@
+{
+ "q": "Can I wax a painted hull?",
+ "slug": "painted-yacht-hull-care-awlgrip",
+ "title": "Painted Yacht Hulls: How to Wash Them Without Harm",
+ "h1": "Painted Yacht Hulls: *How to Wash Them Without Harm*",
+ "short": "Painted hull care",
+ "desc": "A painted yacht hull is not gelcoat. What the paint maker says about washing, waxes, abrasives, salt stains and covers, in plain language.",
+ "cat": "Finish and detailing",
+ "area": "All areas",
+ "img": "classic-sportfish-ace",
+ "alt": "Classic custom sportfish with a painted hull and varnished transom",
+ "answer": "A painted hull is not gelcoat and should not be treated like it. Wash it often with a mild soap and a soft mitt, rinse it well and dry it. Keep abrasives, scratch pads and traditional waxes off it. Paint cannot be compounded back to a shine again and again the way gelcoat can, so the aim is to avoid scratching it in the first place.",
+ "md": "## Why paint is different\nGelcoat is thick. When it dulls, a detailer can cut the surface back and wax it. A sprayed topcoat is thin, and its gloss is in the top layer. Cut through that and the shine is gone until she is painted again.\nMost custom sportfish and many larger yachts are painted. If you do not know what is on your hull, find out before anyone brings a buffer to it.\n## What the maker says\nAwlgrip publishes its own [care instructions](https://www.awlgrip.com/north-america/support/maintaining-an-awlgrip-finish). These are the points owners most often get wrong:\n| The habit | What Awlgrip says |\n| Waxing twice a year | Do not use traditional waxes. They break down, can yellow and attract dirt |\n| A scratch pad on a black mark | No abrasives or pads. They shorten the life of the finish and void its warranty |\n| Teak cleaner running down the side | Keep it off the paint. It can stain and discolor |\n| Metal polish left on a rail base | Do not let it dry on paint, and wash off the residue |\n| Wet cushions or lines left on deck | Trapped moisture can blister the finish |\n| A tight plastic cover | Covers need to breathe and must not chafe |\nAwlgrip makes a hand-applied polymer sealer for owners who want more protection. It is never put on or buffed with a machine. Other paint makers have their own rules, so go by the product that is on your boat.\n## A wash that does no harm\n1. Rinse first, top to bottom, so grit floats off instead of being rubbed in.\n2. Use a soft mitt and a clean bucket. Drop the mitt on the dock, and it goes in the laundry.\n3. Work in the shade, or on one side at a time.\n4. Rinse until the water runs clear. Soap film holds dirt.\n5. Dry with a soft chamois or microfiber.\nFor stubborn salt spots, the maker suggests distilled white vinegar and hot water, then a normal wash.\n## Dark hulls\nNavy and black show everything: salt, towel marks, the line where a fender sat for a week. Put covers on the fenders, move them now and then, and rinse the dust off before anyone leans on the side.\n## When it is scratched\n- A light scuff may come out by hand with the maker's own product.\n- A scratch you can feel needs a painter.\n- A chip to bare wood on a cold-molded hull should be sealed the same day, because water in the wood costs more than paint.\nIf you do not know what is on the hull, ask us to find out before our [wash crews](L:yacht-washing) start. For touch-up and topside paint, see [maintenance and repair](L:yacht-maintenance-and-repair).",
+ "faqs": [
+  [
+   "Can you wax an Awlgrip hull?",
+   "Awlgrip says not to use traditional waxes, because they break down, can yellow the finish and attract dirt. The company makes a hand-applied polymer sealer for owners who want added protection."
+  ],
+  [
+   "Can a painted hull be buffed?",
+   "It depends on the paint. Some topcoats can be polished by a trained hand and others cannot. Find out which product is on the hull before anyone uses a machine on it."
+  ],
+  [
+   "How do I get salt spots off a painted yacht?",
+   "Rinse, then use distilled white vinegar and hot water on the spots, and follow with a normal soap wash and a full rinse. Do not scrub dry salt."
+  ]
+ ],
+ "svc": [
+  [
+   "yacht-washing",
+   "Yacht washing",
+   "Maintenance, turnover and heavy detail washes on a two-week schedule, with photos every visit."
+  ],
+  [
+   "yacht-detailing",
+   "Yacht detailing",
+   "Compound, wax and ceramic coating, teak and brightwork, interiors, canvas and isinglass."
+  ],
+  [
+   "custom-sportfish-management",
+   "Custom sportfish",
+   "Yacht management for custom sportfish in Stuart, Jupiter and Palm Beach: cold-molded hulls, paint, teak, towers, diesels, tournaments and yard periods."
+  ]
+ ],
+ "w": 720,
+ "h": 960
+}

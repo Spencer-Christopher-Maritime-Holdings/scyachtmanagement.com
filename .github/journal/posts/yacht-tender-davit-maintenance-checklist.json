@@ -1,0 +1,47 @@
+{
+ "q": "Will the tender start?",
+ "slug": "yacht-tender-davit-maintenance-checklist",
+ "title": "The Yacht's Tender: The Boat Everyone Forgets to Service",
+ "h1": "The Yacht's Tender: *The Boat Everyone Forgets to Service*",
+ "short": "Tender and davit care",
+ "desc": "A yacht's tender sits in the sun, starts twice a year and hangs over people's heads. A plain checklist for tubes, outboard, fuel, davit and straps.",
+ "cat": "Management and owners",
+ "area": "All areas",
+ "img": "three-consoles-running",
+ "alt": "Center consoles running along the Treasure Coast",
+ "answer": "Give the tender its own line in the maintenance plan. Run the outboard monthly, keep the fuel fresh, cover the tubes from the sun, charge the battery, and have the davit or crane and its lifting straps inspected every year. The engine is what strands you. The lift is what hurts people, so look at that first.",
+ "md": "## The lift first\nA davit or crane holds several hundred pounds over the deck, over the water and sometimes over guests.\n- Look along the whole wire or rope for broken strands, flat spots and rust.\n- Look at the hook, its latch and every shackle. Shackle pins should be wired.\n- Work the controls both ways. Smooth, no jerks, no creeping down when you let go.\n- Look for weeping hydraulic hoses and cracks at the base.\n- Check the lifting straps and the rings in the tender itself. Sun kills webbing.\n- Know the load limit, and count the fuel, the anchor and the water in the bilge.\nNobody stands under a load. No one rides in the tender while it is being lifted, unless the maker says the gear is rated for it. A yearly inspection by someone qualified is money well spent.\n## The outboard\n| Every month | Every year |\n| Start it on a flush, ten to fifteen minutes | Oil, gear oil, filters, plugs |\n| Look for a strong telltale stream | Water pump impeller, by the maker's schedule |\n| Work the tilt and the steering | Zincs, propeller off, fishing line out |\n| Check the kill switch really stops it | Battery test |\n## Fuel that sits\nGasoline goes stale faster than diesel, and ethanol blends draw water. Keep only what you will use soon, add stabilizer if it will sit, and burn it or replace it on a calendar. More tenders fail to start because of old fuel than for any other reason.\nStore portable tanks outside the living space, vented and tied down.\n## Tubes\n- Keep a cover on. Sun is what ages them.\n- Wash with mild soap. Nothing with silicone or petroleum, which weakens the glue.\n- Check pressure in the cool of the morning. A tube filled hard at dawn is overfull by noon.\n- Listen at the valves and the seams.\n- Look at the transom joint and the floor for lifting edges.\n## Papers and safety\nDepending on its size and engine, a tender may need its own registration and its own life jackets, light, sound signal and extinguisher. Check that the numbers are current and that the gear lives in the tender, not in a locker on the big boat.\n## Before guests arrive\n1. Launch it, run it for twenty minutes and bring it back.\n2. Fill the fuel, charge the battery and test the lights.\n3. Put the anchor, line, paddle, pump and a handheld radio aboard.\n4. Show whoever will drive it how to put the kill switch lanyard on.\nDo this two days ahead, while there is still time to get a part.\n## Put it on the list\nA tender is out of sight on the bow, so it drops off everyone's list. For the boats we manage, it can go on the [check sheet](L:standing-overwatch-program) like any other system. Outboards go to our [mechanics](L:yacht-maintenance-and-repair), and tubes and decks are washed with the yacht.",
+ "faqs": [
+  [
+   "How often should a yacht's tender be run?",
+   "About once a month, for ten to fifteen minutes on a flush or in the water. Work the tilt, the steering and the kill switch at the same time."
+  ],
+  [
+   "Why will my tender's outboard not start after sitting?",
+   "Old fuel is the usual reason, then a flat battery and a kill switch lanyard left off. Use fresh fuel, keep the battery charged and check the lanyard first."
+  ],
+  [
+   "How often should a yacht davit be inspected?",
+   "Look at the wire, straps, hook and hydraulics before each use, and have a qualified person inspect it every year. Replace lifting straps at any sign of sun damage or wear."
+  ]
+ ],
+ "svc": [
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "yacht-maintenance-and-repair",
+   "Maintenance and repair",
+   "Diesel mechanics, ABYC electrical, A/C and refrigeration, shipwright and fiberglass work."
+  ],
+  [
+   "yacht-washing",
+   "Yacht washing",
+   "Maintenance, turnover and heavy detail washes on a two-week schedule, with photos every visit."
+  ]
+ ],
+ "w": 960,
+ "h": 540
+}

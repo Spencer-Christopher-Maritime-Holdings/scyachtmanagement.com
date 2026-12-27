@@ -1,0 +1,47 @@
+{
+ "q": "Would my bilge pump keep up?",
+ "slug": "yacht-bilge-pump-and-high-water-alarm-check",
+ "title": "Yacht Bilge Pumps and Alarms: How to Test Them Properly",
+ "h1": "Yacht Bilge Pumps and Alarms: *How to Test Them Properly*",
+ "short": "Bilge pumps and alarms",
+ "desc": "How to test a yacht's bilge pumps, float switches and high-water alarm at the dock, what each fault looks like, and why the water itself matters more.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "man-engine-room",
+ "alt": "Marine diesel engine aboard a yacht",
+ "answer": "Test a bilge pump with water, not with the switch at the helm. Pour in a bucket, let the float bring the pump on by itself, watch the water leave the boat and see that the pump stops. Do the same for the high-water alarm. Then find out where the water in the bilge came from, because a working pump can hide a leak for months.",
+ "md": "## Boats sink at the dock\nThe BoatUS Foundation, going by insurance claim files, says that for every boat that sinks underway, four sink in their slips. In half of those dockside sinkings the water came in through a [fitting below the waterline](https://boatus.org/study-guide/the-boat/preventative-maintenance/), most often at a stuffing box. Nobody was aboard to hear the pump running.\n## A ten-minute test\n1. Find every pump and every float. Many yachts have one for each compartment, and owners often know of only one.\n2. Clear the strainer at the base of the pump.\n3. Pour in clean water until the float lifts. The pump should start with the helm switch in automatic.\n4. Go and look at the outlet. A pump that hums and moves nothing is not a pump.\n5. Lift the high-water float by hand. You should hear the alarm from the dock, not only at the helm.\n6. Note the date and which pumps passed.\n## What the faults look like\n| What you find | Likely cause |\n| Runs by hand, not on the float | Float switch stuck, fouled or failed |\n| Hums, no water moves | Jammed impeller, blocked strainer, split hose |\n| Runs, stops, runs again | Water draining back from a long hose run |\n| Runs every few minutes | A leak. Find it today |\n| Nothing at all | Fuse, corroded splice or flat battery |\n## Where the water comes from\n- Shaft seal or stuffing box.\n- Rudder posts and through-hull fittings.\n- A hose or hose clamp that has let go.\n- Air conditioning condensate, which is normal but should be a trickle.\n- Rain, through a hatch, a deck fitting or a blocked cockpit drain.\nTaste is the old test and still a good one. Salt means the sea. Fresh means rain, the tanks or the air conditioning.\n## Power is part of the pump\nA pump is only as good as the battery behind it. If shore power trips on Friday and nobody comes until Wednesday, the pump lives on what is stored. That is one more reason to look at the batteries and the charger on the same visit.\n## The alarm nobody hears\nA buzzer at the helm helps when you are aboard. When you are away, it helps the neighbors, if they are home. A loud outside alarm or a monitor that sends a message is worth having on any boat that is left alone.\nFloat switches and bilges are on the check sheet for our [Standing Overwatch](L:standing-overwatch-program) visits. Pump wiring goes to our [marine electricians](L:marine-electrical-and-electronics).",
+ "faqs": [
+  [
+   "How often should I test my boat's bilge pump?",
+   "At every scheduled visit, and before any trip. Use real water and let the float switch start the pump. Flipping the switch at the helm only proves that the motor turns."
+  ],
+  [
+   "Why does my bilge pump keep running every few minutes?",
+   "Water is coming in, or water in the discharge hose is draining back and lifting the float. Watch the bilge with the pump off. If the level climbs, find the leak that day."
+  ],
+  [
+   "Do I need a high-water alarm if the bilge pump works?",
+   "Yes. The alarm tells you that the pump has failed or cannot keep up, which is just when you need to know. It should be loud enough to hear from the dock."
+  ]
+ ],
+ "svc": [
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "marine-electrical-and-electronics",
+   "Electrical and electronics",
+   "ABYC-certified marine electricians for yachts in Stuart, Jupiter and Palm Beach: shore power, batteries, chargers, bonding, lighting and electronics."
+  ],
+  [
+   "absentee-owner-yacht-management",
+   "Absentee owners",
+   "Yacht management for owners who live elsewhere. Scheduled visits, washes, dive service, repairs and storm plans in Martin and Palm Beach counties."
+  ]
+ ],
+ "w": 1800,
+ "h": 1200
+}

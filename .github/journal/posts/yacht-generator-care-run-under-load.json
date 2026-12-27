@@ -1,0 +1,47 @@
+{
+ "q": "How should I run the generator?",
+ "slug": "yacht-generator-care-run-under-load",
+ "title": "Yacht Generator Care: Run It Under Load, and Often",
+ "h1": "Yacht Generator Care: *Run It Under Load, and Often*",
+ "short": "Yacht generator care",
+ "desc": "Yacht generators suffer from idling and from sitting. How to exercise one under load, what to check each time and when to call a mechanic.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "garlington-engine-room-aft",
+ "alt": "Engine room of a custom sportfish, looking aft",
+ "answer": "Run a yacht's generator every two to four weeks, long enough to get fully warm, with real load on it. Turn on the air conditioning or the water heater. A diesel that idles along with nothing to do never burns cleanly, and soot and unburned fuel collect in the exhaust. A generator that is never started will let you down in the first quiet anchorage.",
+ "md": "## Light load is hard on a diesel\nGenerator makers, Kohler and Generac among them, warn about long running at less than about 30 percent of rated load. The engine stays too cool to burn all its fuel. What is left ends up as wet, black deposits in the exhaust and on the injectors. The trade calls it wet stacking.\nYachts are prone to it. The set was sized for every air conditioner in August, and in January it is asked to run a coffee maker.\n## A proper exercise run\n1. Check oil, coolant and the seawater strainer.\n2. Start it and let it settle for a few minutes with no load.\n3. Look over the side for steady cooling water.\n4. Bring on load in steps: water heater, chargers, then air conditioning.\n5. Let it work for about an hour. Read the gauges halfway through and again at the end.\n6. Take the load off, let it cool for five minutes, then stop it.\nWrite down the hours, the load and anything that sounded new.\n## What to look at while it runs\n| Check | Good | Not good |\n| Exhaust | Clear, steady water | Black smoke, dry exhaust, steam |\n| Voltage and frequency | Steady as load comes on | Sags or hunts |\n| Oil pressure and temperature | The same as last month | Drifting over several runs |\n| The sound box | Dry | Oil, salt crust, belt dust |\nThat last column is why the log matters. One reading says little. Six in a row tell a mechanic where to look.\n## Inside the box\nA sound shield keeps the noise in and hides everything else. Take a side off at least monthly. Salt crust under a hose end is a leak that has already dried. Black dust is a belt going. Rust on the bottom pan means that water is standing where it should not.\n## Service that gets forgotten\n- Raw-water impeller, on the same schedule as the main engines.\n- Zinc in the heat exchanger, where one is fitted.\n- Fuel filters, more often if the boat sits.\n- Exhaust elbow, which rusts from the inside.\n- The start battery. It is often the oldest one aboard.\nGenerators can also pile up more hours than the main engines. Go by its own hour meter, not by theirs.\n## Before a trip\nGive it a full-load run a week ahead, not on the morning you leave. A week leaves time to get a part.\nOur [diesel mechanics](L:marine-diesel-service) service generators aboard at your slip. For raw-water pumps, see [impellers: schedule and warning signs](L:blog/raw-water-impeller-replacement-schedule).",
+ "faqs": [
+  [
+   "How often should I run my boat's generator?",
+   "Every two to four weeks if the boat sits, for about an hour, with enough load to bring it to full working temperature. Your engine maker's book takes priority over any rule of thumb."
+  ],
+  [
+   "What is wet stacking on a marine generator?",
+   "It is a build-up of unburned fuel and soot in the exhaust of a diesel that runs too lightly loaded to get hot. Black, oily residue at the exhaust is the usual sign. Regular running under real load prevents most of it."
+  ],
+  [
+   "Is it bad to run a generator with no load?",
+   "A few minutes while it warms up or cools down is normal. Hours of it, week after week, is hard on a diesel."
+  ]
+ ],
+ "svc": [
+  [
+   "marine-diesel-service",
+   "Diesel and generators",
+   "Marine diesel and generator service aboard your yacht in Stuart, Jupiter and Palm Beach: scheduled service, oil sampling, troubleshooting and repowers."
+  ],
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "yacht-maintenance-and-repair",
+   "Maintenance and repair",
+   "Diesel mechanics, ABYC electrical, A/C and refrigeration, shipwright and fiberglass work."
+  ]
+ ],
+ "w": 910,
+ "h": 600
+}

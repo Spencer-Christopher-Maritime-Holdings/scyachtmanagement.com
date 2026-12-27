@@ -1,0 +1,47 @@
+{
+ "q": "How do I know a battery is going?",
+ "slug": "yacht-battery-care-testing-replacement",
+ "title": "Yacht Batteries: Testing, Charging and When to Replace",
+ "h1": "Yacht Batteries: *Testing, Charging and When to Replace*",
+ "short": "Yacht batteries",
+ "desc": "How to tell whether a yacht's batteries are holding up in Florida heat: resting voltage, load testing, charger settings and when to change the bank.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "electrical-breaker-panel",
+ "alt": "Breaker panel aboard a motor yacht",
+ "answer": "Test a yacht's batteries at rest and then under load. A healthy 12-volt lead-acid or AGM battery reads about 12.6 to 12.8 volts after a few hours with the charger off. Much below 12.4 it is not full, and if it drops quickly when a load comes on, it is near its end. Heat ages batteries, so Florida engine rooms wear them out early.",
+ "md": "## Reading the numbers\n| At rest, charger off | Lead-acid or AGM, roughly |\n| 12.6 to 12.8 volts | Full |\n| 12.4 volts | About three-quarters |\n| 12.2 volts | About half |\n| 12.0 volts or less | Nearly flat, and doing itself harm |\nDouble the figures for a 24-volt bank. Lithium batteries hold a flat voltage until they are almost empty, so these numbers do not apply to them. Use the battery's own monitor.\n## The test that counts\nVoltage tells you how full a battery is, not how much it can hold. For that you need a load.\n1. Turn the charger off and let the bank rest for a few hours.\n2. Read each battery on its own, not only the bank.\n3. Put a known load on, or use a proper tester, and watch the voltage.\n4. Compare with last time. One battery that falls faster than its neighbors is dragging the rest down.\n## Why banks die young here\n- **Heat.** Batteries live in engine rooms, and warmth speeds up the wear inside them.\n- **The wrong charger setting.** Flooded, gel, AGM and lithium each want a different profile. New batteries on the old setting is a common mistake.\n- **Sitting half empty.** A lead battery left partly charged slowly loses what it can hold.\n- **Small steady loads.** Bilge pumps, memory circuits, a cabin light left on. With shore power tripped, they flatten a bank within days.\n## Look, do not only measure\n- Swollen case: replace it, and find out why it was overcharged.\n- White or green growth on the posts: clean, tighten and protect.\n- A warm cable end: a loose connection making heat.\n- Rotten-egg smell: open the space, turn the charger off and call someone. Do not make a spark.\n- Water level on flooded batteries: over the plates, topped up with distilled water.\n## Replace the set\nMixing one new battery into an old bank shortens the life of the new one. Change the whole bank together, same type and same age, and write the date on the case with a marker.\nStart batteries and house batteries do different jobs. A start battery gives a short burst. A house bank gives a little for a long time. Neither does the other's work well.\n## What to keep in the log\nDate fitted, type, charger setting and a voltage reading at each visit. A bank that falls a tenth of a volt a month is telling you when to plan, which is better than finding out at the fuel dock.\nBatteries and charging are on every [Standing Overwatch](L:standing-overwatch-program) check. Banks, chargers and cabling go to our [ABYC-certified electricians](L:marine-electrical-and-electronics).",
+ "faqs": [
+  [
+   "What voltage should a yacht battery read?",
+   "A fully charged 12-volt lead-acid or AGM battery reads about 12.6 to 12.8 volts after resting for a few hours with the charger off. About 12.2 volts means that it is half empty."
+  ],
+  [
+   "Should I leave the battery charger on when I leave the boat?",
+   "Usually yes, if it is a modern multi-stage charger set for your battery type and someone looks at the boat on a schedule. An old or wrongly set charger can cook a bank."
+  ],
+  [
+   "Can I replace just one battery in the bank?",
+   "It is better to change the whole bank. An older battery pulls a new one down to its level, and you end up buying twice."
+  ]
+ ],
+ "svc": [
+  [
+   "marine-electrical-and-electronics",
+   "Electrical and electronics",
+   "ABYC-certified marine electricians for yachts in Stuart, Jupiter and Palm Beach: shore power, batteries, chargers, bonding, lighting and electronics."
+  ],
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "yacht-maintenance-and-repair",
+   "Maintenance and repair",
+   "Diesel mechanics, ABYC electrical, A/C and refrigeration, shipwright and fiberglass work."
+  ]
+ ],
+ "w": 1240,
+ "h": 930
+}

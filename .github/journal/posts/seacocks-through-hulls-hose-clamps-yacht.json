@@ -1,0 +1,47 @@
+{
+ "q": "Would my seacocks close in a hurry?",
+ "slug": "seacocks-through-hulls-hose-clamps-yacht",
+ "title": "Seacocks and Hose Clamps: Small Parts That Sink Yachts",
+ "h1": "Seacocks and Hose Clamps: *Small Parts That Sink Yachts*",
+ "short": "Seacocks and hose clamps",
+ "desc": "A seacock that will not close and a rusted hose clamp are small parts with big consequences. How to find, work and inspect them on a yacht.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "failed-hose-clamps",
+ "alt": "Rusted hose clamps taken off a yacht and laid on a towel",
+ "answer": "Every opening below the waterline should have a valve you can reach and close by hand. Work each seacock at least every other month, look at both clamps on every hose and replace any clamp that shows rust. A valve that has not moved in a year may not move on the day a hose lets go.",
+ "md": "## Know where they all are\nA mid-size yacht can have a dozen or more openings through the hull: engines, generator, air conditioning, livewells, heads, washdown, sink drains. Few owners can name them all.\nDraw the hull as an outline and mark each one. Note what it feeds, what turns it and which hatch it hides under. Laminate the drawing and keep one copy at the helm and one in the engine room. In a flood nobody should be hunting for a hatch.\n## Working the valves\n1. Turn off whatever draws through the valve first.\n2. Close it fully, then open it fully. A quarter-turn handle should swing right through.\n3. If it is stiff, work it gently. Do not put a pipe on the handle.\n4. Turn the equipment back on and check for flow.\n5. Write down any that are stiff, weeping or stuck. They go on the next haul-out list.\nLeave the valves the way you found them. An engine started on a closed seacock loses its impeller within a minute or two.\n## Reading a clamp\n| What you see | What to do |\n| Bright band, clean screw | Leave it |\n| Rust at the screw housing | Replace. It is worse underneath |\n| Band cut into the hose | Replace the clamp and look at the hose |\n| One clamp where two would fit | Add the second |\n| A different metal from its neighbor | Replace with all-stainless, screw included |\nThe photo at the top of this page shows clamps like those. From above, most of them would have passed a quick look. Run a finger or a small mirror round the back, where the water sits.\n## Hoses\n- Squeeze them. Soft, spongy or crunchy means replace.\n- Look for cracks where the hose leaves the fitting.\n- Look for a bulge near an engine.\n- Read the date printed on the side, if there is one.\n## Plugs on a string\nTie a tapered softwood or foam plug of the right size to each fitting. It costs next to nothing, and it turns a sinking into a nuisance while you sort out the rest.\n## Leaving her for a month\nClose what does not need to be open: heads, livewells, washdown, sinks below the waterline. Leave the air conditioning open if it is running. Put a list at the helm of everything you closed, so that nobody starts an engine without reading it.\n## At haul-out\nThis is the time to replace a stuck valve, service the good ones and look at the fittings from outside. Pink metal is a warning. It means that the zinc has gone out of the bronze or brass and the strength has gone with it.\nWe find tired clamps on [Standing Overwatch](L:standing-overwatch-program) visits and change them before they let go. Valves and hoses are work for our [shipwrights and mechanics](L:yacht-maintenance-and-repair).",
+ "faqs": [
+  [
+   "How often should seacocks be opened and closed?",
+   "At least every other month, and before any long trip. Valves that never move tend to seize, and you only find out in an emergency."
+  ],
+  [
+   "Should boat hoses have two clamps?",
+   "Below the waterline, two clamps are good practice wherever the fitting is long enough for both to seat fully. Use all-stainless clamps, with the screws placed on opposite sides."
+  ],
+  [
+   "Should I close the seacocks when I leave the boat?",
+   "Close the ones that serve nothing while you are away, such as heads and livewells, and leave a list at the helm. Keep the air conditioning seacock open if the system is running."
+  ]
+ ],
+ "svc": [
+  [
+   "yacht-maintenance-and-repair",
+   "Maintenance and repair",
+   "Diesel mechanics, ABYC electrical, A/C and refrigeration, shipwright and fiberglass work."
+  ],
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "yacht-bottom-cleaning",
+   "Dive and bottom cleaning",
+   "Scheduled hull cleaning, zinc changes and running gear inspection by divers in Stuart, Jupiter and Palm Beach. A written diver report after every dive."
+  ]
+ ],
+ "w": 1800,
+ "h": 2400
+}

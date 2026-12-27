@@ -1,0 +1,47 @@
+{
+ "q": "How do I look after the watermaker?",
+ "slug": "yacht-watermaker-care-flushing-storage",
+ "title": "Yacht Watermakers: Flushing, Storage and Common Faults",
+ "h1": "Yacht Watermakers: *Flushing, Storage and Common Faults*",
+ "short": "Watermaker care",
+ "desc": "A yacht's watermaker is harmed more by sitting than by running. How to flush it, when to store it, and what low output or bad taste is telling you.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "superyacht-underway",
+ "alt": "Large yacht underway off a green headland",
+ "answer": "Flush a watermaker with fresh, chlorine-free water after every use, and keep flushing it on schedule while it sits. If it will not run for more than a few weeks, have it stored with the maker's preservative. Do not run it in a harbor with oil on the water. Oil and chlorine both ruin the membrane, which is the costly part.",
+ "md": "## What is inside\nSeawater is filtered, then pushed at high pressure against a membrane. Fresh water passes through. The salt goes back over the side with the rest. Everything that goes wrong is either dirt in front of the membrane, damage to it or a tired pump.\n## Why sitting is worse than working\nSeawater left in the system starts to grow things and to scale. Spectra, one of the makers, recommends a [freshwater flush after every use](https://spectrawatermakers.com/pages/faq) and warns that oil in the feed water can permanently damage the membrane. Many units flush themselves on a timer, but only if the power is on and there is fresh water in the tank.\nThat catches people. The boat is closed up, somebody drains the water tanks, and the timer flushes with nothing.\n## A schedule that works\n| When | Do |\n| After each run | Freshwater flush |\n| While she sits | Flush about weekly, or as the maker says |\n| Idle for more than a few weeks | Preservative, by the book |\n| Every few runs | Look at the prefilters, change when they brown |\n| Each season | Pump oil, hoses, a test of the product water |\nYour manual has the exact figures, and it outranks this table.\n## Chlorine\nDock water is chlorinated, and chlorine attacks the membrane. If you flush from tanks that were filled at the dock, a carbon filter has to stand between the tank and the watermaker, and it has to be changed on time. If nobody can tell you when it was last changed, change it.\n## Where to run it\n- Offshore or in clean, moving water.\n- Not in a marina, a fuel dock basin or a muddy river after rain.\n- Not where you can see a sheen.\n- Let the first few minutes go over the side before you fill the tank.\n## Reading the trouble\n| Symptom | First thing to check |\n| Output is down | Prefilters, cold seawater, then the membrane |\n| Shuts off on low pressure | Strainer, seacock, air in the feed |\n| Water tastes salty | Test it. Then an O-ring or the membrane |\n| Smells of eggs | It sat without a flush |\n| Pump is loud | Air leak on the suction side |\nA small handheld meter that reads dissolved solids is worth carrying. Test each batch, write the number down, and you will see a membrane fading months before you taste it.\n## Before the islands\nRun it for a full tank a couple of weeks ahead, not the day before. Carry prefilters, a carbon filter, pump oil and O-rings. Water is available in many Bahamian marinas, but you did not buy a watermaker to stand in line for a hose.\n## When you come home\nDecide the day you tie up: is it being used again within the month? If yes, keep it flushing. If no, have it stored. The worst choice is the one that gets made by default.\nWe service [plumbing and watermakers](L:yacht-maintenance-and-repair) aboard, and for boats we look after, the flush can go on the [visit list](L:standing-overwatch-program).",
+ "faqs": [
+  [
+   "How often should a yacht's watermaker be flushed?",
+   "After every use, and about weekly while it sits, unless the maker says otherwise. Use fresh water with the chlorine filtered out."
+  ],
+  [
+   "Can I run my watermaker in a marina?",
+   "It is better not to. Marina water can carry fuel and oil, and oil can permanently damage the membrane. Run it offshore or in clean, moving water."
+  ],
+  [
+   "What does pickling a watermaker mean?",
+   "It means filling the system with the maker's preservative so nothing grows in it while it is out of use. It is done when the unit will sit for more than a few weeks, and it is rinsed out before you make water again."
+  ]
+ ],
+ "svc": [
+  [
+   "yacht-maintenance-and-repair",
+   "Maintenance and repair",
+   "Diesel mechanics, ABYC electrical, A/C and refrigeration, shipwright and fiberglass work."
+  ],
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "captain-and-concierge",
+   "Captains, concierge and dive",
+   "Licensed captains and mates, provisioning, owner accounts, dockage and scheduled bottom cleaning."
+  ]
+ ],
+ "w": 1200,
+ "h": 900
+}

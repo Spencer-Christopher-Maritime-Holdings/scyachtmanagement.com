@@ -1,0 +1,47 @@
+{
+ "q": "Is that drip normal?",
+ "slug": "stuffing-box-dripless-shaft-seal-care",
+ "title": "Stuffing Box or Dripless Seal: What a Shaft Should Drip",
+ "h1": "Stuffing Box or Dripless Seal: *What a Shaft Should Drip*",
+ "short": "Shaft seals and drips",
+ "desc": "How a yacht's shaft seals work, how much a stuffing box should drip, when a dripless bellows is due and the warning signs that mean call today.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "bottom-paint-on-stands",
+ "alt": "Hull on stands with new bottom paint and running gear taped off",
+ "answer": "A traditional stuffing box should drip slowly while the shaft turns and hardly at all when it is stopped. A dripless seal should stay dry. If a stuffing box runs hot, streams at rest, or a dripless seal sprays or leaves black dust, do not put off the call. PYI, which makes the common PSS dripless seal, recommends new bellows every six years.",
+ "md": "## Two ways to keep the sea out\n**Stuffing box.** Rings of packing are squeezed round the shaft by a nut or a plate. The packing needs a little water to stay cool, so it is meant to drip.\n**Dripless seal.** A rubber bellows presses one smooth face against another that turns with the shaft. No drip, and no packing. The rubber is what ages.\nLook at yours before you read on. Many owners have never seen their shaft seals, which sit low and aft where the light is poor.\n## What is normal\n| Type | Shaft turning | Shaft stopped |\n| Traditional packing | A few drops a minute | None, or a rare drop |\n| Modern low-friction packing | Very little, sometimes nothing | None |\n| Dripless | Dry | Dry |\nFollow the maker's figures if you have them.\n## Hand test\nAfter an hour underway, with the engines stopped and the shaft not turning, put the back of your hand near the housing. Cool or slightly warm is fine. Too hot to touch means that it is too tight or short of water. Never reach near a shaft that can turn, and take the key with you when you go below.\n## Dripless: what to watch\n- **Age.** Write the date of the last bellows change on the bulkhead beside it. PYI's advice for its own seal is [every six years](https://www.pyiinc.com/downloads/pss-shaft-seal/sport-boat-guide-lines.pdf).\n- **Black dust** round the seal: the faces are running dry or wearing.\n- **Salt crust** on nearby machinery: it is spraying underway, when nobody is looking.\n- **Water feed.** On faster boats a small hose brings cooling water to the seal. If it kinks or clogs, the seal overheats.\n- **The collar.** If it slips along the shaft, the seal opens. Its set screws are used once and then replaced.\n- **After launching.** Ask the yard to burp the bellows, so there is no air trapped in it.\n## Packing: what to watch\n- A drip that has turned into a trickle at rest.\n- A nut that has been tightened so often there is no thread left.\n- Green or white growth on the bronze.\n- A scored shaft under the packing. New rings will not seal on a groove.\nDo not chase a drip by tightening hard. A stuffing box that is too tight burns its packing and scores the shaft.\n## If it lets go\n1. Stop that shaft and lock it if you can.\n2. Get the pumps going and find the biggest one you have.\n3. Wrap the seal tightly with whatever is to hand: rubber sheet, a towel and strong tape.\n4. Head for shoal water or a lift, and call ahead.\n## When to do the work\nNew bellows, and most packing jobs done properly, belong to a haul-out. If the boat is coming out this year for paint and the bellows are past five years old, do both at once.\nShaft seals are part of our [engine room checks](L:blog/engine-room-checks-prevent-repairs). Replacement is scheduled with the [yard period](L:yacht-maintenance-and-repair).",
+ "faqs": [
+  [
+   "How much should a stuffing box drip?",
+   "A few drops a minute while the shaft turns and almost nothing at rest is normal for traditional packing. Newer low-friction packing may hardly drip at all. A steady trickle at rest needs attention."
+  ],
+  [
+   "How often should a dripless shaft seal be replaced?",
+   "The maker of the PSS seal recommends new bellows every six years as a precaution. Other makes have their own schedule. Go by age, not by whether it looks good."
+  ],
+  [
+   "What does black dust around my shaft seal mean?",
+   "On a dripless seal it usually means that the two faces are wearing, often because cooling water is not reaching them. Have it looked at before the next long run."
+  ]
+ ],
+ "svc": [
+  [
+   "yacht-maintenance-and-repair",
+   "Maintenance and repair",
+   "Diesel mechanics, ABYC electrical, A/C and refrigeration, shipwright and fiberglass work."
+  ],
+  [
+   "marine-diesel-service",
+   "Diesel and generators",
+   "Marine diesel and generator service aboard your yacht in Stuart, Jupiter and Palm Beach: scheduled service, oil sampling, troubleshooting and repowers."
+  ],
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ]
+ ],
+ "w": 1800,
+ "h": 1350
+}

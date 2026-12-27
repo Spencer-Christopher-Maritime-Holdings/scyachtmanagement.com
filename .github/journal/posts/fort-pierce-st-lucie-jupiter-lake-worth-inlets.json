@@ -1,0 +1,47 @@
+{
+ "q": "Which inlet should I use?",
+ "slug": "fort-pierce-st-lucie-jupiter-lake-worth-inlets",
+ "title": "Four Inlets, Fort Pierce to Palm Beach: Which to Use",
+ "h1": "Four Inlets, Fort Pierce to Palm Beach: *Which to Use*",
+ "short": "Four local inlets compared",
+ "desc": "Fort Pierce, St. Lucie, Jupiter and Lake Worth inlets compared for yacht owners: which are deep, which shift, and which to pick when it is rough.",
+ "cat": "Local waters",
+ "area": "All areas",
+ "img": "helm-sunset-inlet",
+ "alt": "Flybridge helm at sunset near the St. Lucie Inlet",
+ "answer": "For a yacht with any draft, or on any day with sea running, use Fort Pierce or Lake Worth. Both are dredged ship channels between jetties. The St. Lucie and Jupiter inlets are closer to many docks, but both shoal and shift, and NOAA's Coast Pilot calls each of them dangerous for small boats not built for open water. They need settled weather, daylight, tide and local knowledge.",
+ "md": "## Side by side, north to south\n| Inlet | What the Coast Pilot describes | Best used for |\n| Fort Pierce | Federal project for a 30-foot entrance channel, two jetties | Deep draft, or any doubt |\n| St. Lucie | Shoaling across the channel, buoys moved often | Local boats, good conditions |\n| Jupiter | Shallow sandbars, entrance that builds up continuously | Small, shallow boats with local knowledge |\n| Lake Worth | Federal project for a 35-foot entrance channel, two jetties | Deep draft, or any doubt |\nThe descriptions come from NOAA's [Coast Pilot 4](https://www.nauticalcharts.noaa.gov/publications/coast-pilot/files/cp4/CPB4_C10_WEB.pdf). A project depth is what the channel is meant to be, not a promise for today. Check the current chart and notices for all four.\n## Fort Pierce\nWide, deep and well marked, with ships to share it with. The current runs hard here, and an ebb against an onshore sea makes it rough between the jetties. Even so, it is the inlet that people in Stuart turn to when their own is closed out. By the Intracoastal, allow plenty of time at legal speeds.\n## St. Lucie\nThe home inlet for Stuart, and a fine one on the right day. The channel moves, so follow the buoys you see, go near high water and keep an eye on the swell from the east. We have written about it on its own: [running the St. Lucie Inlet](L:blog/running-the-st-lucie-inlet).\n## Jupiter\nHandsome from the beach and hard on boats. The bar is close to the entrance, the current is quick, and there is not much room to change your mind. Many owners who keep yachts in Jupiter never use it. They run the Intracoastal south to Lake Worth instead, and they are right to.\n## Lake Worth\nAlso called the Palm Beach Inlet. It is a commercial port entrance, deep and jettied, and the usual way out for larger yachts between Jupiter and Boca Raton. Expect freighters, a busy anchorage inside and a crowd on winter weekends.\n## Choosing on the day\n1. What do you draw, with full fuel and guests?\n2. What is the swell doing, and from where? The wind on the river does not tell you.\n3. Where is the tide, and where will it be when you come home?\n4. Will you be back before dark? If not, plan on a ship inlet.\n5. Have you, or has your captain, run this one in the last month?\nIf two answers make you hesitate, take the deep one. An extra hour on the Intracoastal is a cheap hour.\n## Coming home tired\nMost trouble happens on the way in. Decide at noon, not at the sea buoy, which inlet you will use, and keep enough fuel to go to the other one.\nOur [licensed captains](L:captain-and-concierge) know these four and will tell you honestly which one suits your boat. For Jupiter owners, there is more in [keeping a yacht in Jupiter](L:blog/keeping-a-yacht-in-jupiter-fl).\nThis is general guidance and not a substitute for current charts, notices and judgment on the day.",
+ "faqs": [
+  [
+   "What is the safest inlet near Stuart, Florida?",
+   "For a larger yacht or in poor conditions, Fort Pierce to the north and Lake Worth to the south. Both are dredged ship channels protected by jetties. The St. Lucie Inlet is closer, but it shoals and shifts."
+  ],
+  [
+   "Can a yacht use Jupiter Inlet?",
+   "Small, shallow boats with local knowledge use it in good conditions. The Coast Pilot describes shallow sandbars and constant shoaling. Most larger yachts in Jupiter run the Intracoastal to Lake Worth Inlet instead."
+  ],
+  [
+   "Is Lake Worth Inlet the same as Palm Beach Inlet?",
+   "Yes. Lake Worth Inlet is the name on the chart, and many people call it the Palm Beach Inlet. It is the entrance to the Port of Palm Beach."
+  ]
+ ],
+ "svc": [
+  [
+   "captain-and-concierge",
+   "Captains, concierge and dive",
+   "Licensed captains and mates, provisioning, owner accounts, dockage and scheduled bottom cleaning."
+  ],
+  [
+   "custom-sportfish-management",
+   "Custom sportfish",
+   "Yacht management for custom sportfish in Stuart, Jupiter and Palm Beach: cold-molded hulls, paint, teak, towers, diesels, tournaments and yard periods."
+  ],
+  [
+   "yacht-management-stuart-fl",
+   "Yacht management in Stuart",
+   "Private docks on the St. Lucie and Indian rivers, Sewall's Point, Palm City and Manatee Pocket."
+  ]
+ ],
+ "w": 1800,
+ "h": 1350
+}

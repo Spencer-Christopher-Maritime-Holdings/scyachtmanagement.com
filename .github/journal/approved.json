@@ -26,5 +26,97 @@
  "2027-01-02": {
   "slug": "yacht-air-conditioning-raw-water-flow",
   "sha256": "7bbc98c07d08207d21753093a56442773c40a215f1e59e8976c7f573a0cd9623"
+ },
+ "2027-01-03": {
+  "slug": "yacht-bilge-pump-and-high-water-alarm-check",
+  "sha256": "e6e2c8bb4959310f75cac97dd605c46518891dd764025f56881c6415d1e06c58"
+ },
+ "2027-01-04": {
+  "slug": "cold-front-dock-lines-south-florida",
+  "sha256": "2cb9d20f752f810ab5e90c8f9437134e98b9603c4bf328b70efde5c8b5ab5683"
+ },
+ "2027-01-05": {
+  "slug": "painted-yacht-hull-care-awlgrip",
+  "sha256": "eb31bedf26b06a73bfcc03ed7cb89d611f1c6579d6b27e7c10314b0c77f0c48a"
+ },
+ "2027-01-06": {
+  "slug": "yacht-generator-care-run-under-load",
+  "sha256": "b93b9ba9c5291591b1a21fb205546cf1b41b090df3a6f91d63b1ed8d756573bf"
+ },
+ "2027-01-07": {
+  "slug": "martin-county-boat-speed-zones-manatees",
+  "sha256": "855182e3bb0549248f8a0124bbb8a3149bf126cb52365f6705aa5294465b0727"
+ },
+ "2027-01-08": {
+  "slug": "yacht-safety-gear-expiration-dates",
+  "sha256": "99f26a6813863eb66b354af8357224229d9ab06fa0cd4bdcd924d2e3de829389"
+ },
+ "2027-01-09": {
+  "slug": "sailfish-season-sportfish-prep-stuart",
+  "sha256": "376babd44d0ab10af15ed7b6cef4edd1a95f7b0b8371cf33cca529266371ed03"
+ },
+ "2027-01-10": {
+  "slug": "yacht-battery-care-testing-replacement",
+  "sha256": "839f298f5fbc8b9737b00f35bc3b1d0f22dacf38387113b7f942b5bf6b952c0e"
+ },
+ "2027-01-11": {
+  "slug": "yacht-canvas-and-cover-care-florida",
+  "sha256": "99e419191b9e284546e67ebd9b9540c670c97db78275921f8d7bcc55ee48e5fb"
+ },
+ "2027-01-12": {
+  "slug": "gulf-stream-crossing-winter-north-wind",
+  "sha256": "c69b1e5ed576772d918913848dcc0207696fc7d3c2a79d3858074e69191b38c2"
+ },
+ "2027-01-13": {
+  "slug": "seacocks-through-hulls-hose-clamps-yacht",
+  "sha256": "19749543d1c91f7a72ce9e09361c35ff08201356b119b81abde74caaa2aaf534"
+ },
+ "2027-01-14": {
+  "slug": "yacht-interior-care-salt-air-humidity",
+  "sha256": "d85692cba42ee4badf7405c7e8206c51e6e0ff2fbb8c1e85a0ae87ab4d2d36f8"
+ },
+ "2027-01-15": {
+  "slug": "yacht-vibration-propeller-shaft-causes",
+  "sha256": "27b413ee23aa727c6c39120fcbe360897bf746a87a267576d914cd544764575d"
+ },
+ "2027-01-16": {
+  "slug": "fort-pierce-st-lucie-jupiter-lake-worth-inlets",
+  "sha256": "6a43bb81793f34d02b080d9041c56986fb9861174daa3029bb57d41b95cce232"
+ },
+ "2027-01-17": {
+  "slug": "yacht-head-odor-holding-tank-hoses",
+  "sha256": "c30bcabe55023a80be53c9cdd73ceba59044882fa86ed6b97621f5ceefb72eb1"
+ },
+ "2027-01-18": {
+  "slug": "first-90-days-new-to-you-yacht",
+  "sha256": "95752eddefbbad975b7b11be7bb2ac12d75683d53ec8ec162887a2bae7e2fc9c"
+ },
+ "2027-01-19": {
+  "slug": "stuffing-box-dripless-shaft-seal-care",
+  "sha256": "c3be4ce892974e0c92158c5ff4f289177149f8d32e923d24f61de6033cc5d995"
+ },
+ "2027-01-20": {
+  "slug": "aluminum-tower-outrigger-corrosion-care",
+  "sha256": "c7b8d5ca864b11a6b215a98adb3ff805863c71e04c98f07c0ca8966e75a3340d"
+ },
+ "2027-01-21": {
+  "slug": "yacht-diesel-fuel-water-contamination",
+  "sha256": "0fa81de885c408305db67593a38b604a90a011f17b937299ac02db8eea49e3ef"
+ },
+ "2027-01-22": {
+  "slug": "teak-deck-seams-bungs-repair-signs",
+  "sha256": "0d2339d3f3850539a170f82928b13ebd1b00e3057e809dc766950cc9ad944613"
+ },
+ "2027-01-23": {
+  "slug": "yacht-watermaker-care-flushing-storage",
+  "sha256": "b53684759326f0f0b115724af97bc7648bd5b0349d2813b49f2ea9df6559c807"
+ },
+ "2027-01-24": {
+  "slug": "yacht-tender-davit-maintenance-checklist",
+  "sha256": "f100df32db94ef22bfc2a514568d0ae83b8102185ae87b9d37cb7998d21041ba"
+ },
+ "2027-01-25": {
+  "slug": "prepare-yacht-for-marine-survey-checklist",
+  "sha256": "828878978a2dc98c066f4a95e1cc0795514c1164e8067b19b4bcc054c40dd456"
  }
 }

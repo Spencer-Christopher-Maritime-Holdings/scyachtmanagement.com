@@ -1,0 +1,47 @@
+{
+ "q": "Is my safety gear out of date?",
+ "slug": "yacht-safety-gear-expiration-dates",
+ "title": "Yacht Safety Gear Dates: What Expires, and When It Does",
+ "h1": "Yacht Safety Gear Dates: *What Expires, and When It Does*",
+ "short": "Safety gear dates",
+ "desc": "Flares, extinguishers, EPIRB registration, life rafts and life jackets all carry dates. A one-page list for yacht owners to check each January.",
+ "cat": "Ownership",
+ "area": "All areas",
+ "img": "yacht-underway-aerial",
+ "alt": "Yacht underway seen from above",
+ "answer": "Check the dates once a year, all on the same day. Flares are good for 42 months from manufacture. A disposable fire extinguisher is done 12 years after the date stamped on it. An EPIRB has to be re-registered with NOAA every two years, and its battery carries its own date. Life rafts and inflatable life jackets follow their maker's service schedule.",
+ "md": "## The list\n| Item | What to look for | The limit |\n| Hand and aerial flares | Date printed on each one | [42 months from manufacture](https://boatus.org/study-guide/boating-equipment/visual-distress-signals/) |\n| Disposable fire extinguisher | Year stamped on the bottle | [12 years](https://boatus.org/boating-safety/fire-extinguishers/) |\n| Fixed engine room system | Inspection tag, gauge | Yearly check, or as the maker says |\n| EPIRB registration | NOAA sticker or your online account | [Renew every two years](https://beaconregistration.noaa.gov/RGDB/faq) |\n| EPIRB battery and release | Dates on the unit and its bracket | As marked |\n| Life raft | Service card in the canister | As the maker says |\n| Inflatable life jackets | Cylinder, cartridge date, bladder | Yearly look, cartridge as marked |\n| First aid kit | Tablets, burn cream, gloves | As marked |\n## Extinguishers have newer rules\nSince April 2022, boats of model year 2018 and newer need extinguishers marked 5-B, 10-B or 20-B. The older B-I and B-II labels no longer count on those boats. Older boats may keep theirs as long as they are in good order and not past 12 years.\nHow many you need depends on length and on whether there is a fixed system. The BoatUS Foundation page linked in the table has the chart up to 65 feet. Larger yachts follow other rules.\n## The EPIRB is only as good as its details\nWhen a beacon goes off, the first thing rescuers do is call the numbers on file. If the boat has changed hands, or the phone number belongs to the last captain, that call goes nowhere. Registration is free, and it is tied to the owner as well as the boat. If you bought her last year, check it today.\n## Do it in one hour\n1. Lay everything out on the salon table and photograph each date.\n2. Write the dates in one list, with the next one due at the top.\n3. Order replacements for anything that runs out before next January.\n4. Book the raft and the fixed system now, before the spring rush.\n5. Put it all back where it belongs, and show your guests where that is.\n## Old flares\nOut-of-date flares do not count toward the requirement. They are also hazardous, so keep them out of the household trash. Ask your county's hazardous waste site or fire rescue how to hand them in.\n## Keep the list with the boat\nDates get missed when they live in one person's head. For boats in our care, dates like these can sit in the [vessel file](L:standing-overwatch-program) beside the maintenance intervals, where somebody looks at them. For trips to the islands, see [before and after a Bahamas run](L:blog/sportfish-bahamas-trip-prep).\nRules change. Confirm current requirements with the Coast Guard before you rely on this list.",
+ "faqs": [
+  [
+   "How long are boat flares good for?",
+   "Forty-two months from the date of manufacture. The date is printed on each flare. Expired flares do not count toward the Coast Guard requirement."
+  ],
+  [
+   "Do boat fire extinguishers expire?",
+   "Yes. A disposable extinguisher must be removed from service 12 years after the date stamped on the bottle. Replace it sooner if the gauge is low, the pin is missing or it is corroded."
+  ],
+  [
+   "How often do I have to register an EPIRB?",
+   "NOAA requires renewal every two years, and right away if the boat, the owner or the phone numbers change. Registration is free."
+  ]
+ ],
+ "svc": [
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "captain-and-concierge",
+   "Captains, concierge and dive",
+   "Licensed captains and mates, provisioning, owner accounts, dockage and scheduled bottom cleaning."
+  ],
+  [
+   "absentee-owner-yacht-management",
+   "Absentee owners",
+   "Yacht management for owners who live elsewhere. Scheduled visits, washes, dive service, repairs and storm plans in Martin and Palm Beach counties."
+  ]
+ ],
+ "w": 1800,
+ "h": 1013
+}

@@ -1,0 +1,47 @@
+{
+ "q": "Why does the head smell?",
+ "slug": "yacht-head-odor-holding-tank-hoses",
+ "title": "Yacht Head Odors: Where the Smell Really Comes From",
+ "h1": "Yacht Head Odors: *Where the Smell Really Comes From*",
+ "short": "Yacht head odors",
+ "desc": "Yacht head smells usually come from seawater, hoses or a starved tank vent, not from the bowl. How to track an odor down and fix it for good.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "vip-head-teak",
+ "alt": "Varnished teak head aboard a yacht",
+ "answer": "A smell in a yacht's head usually comes from one of three places: seawater that has gone stale in the lines, sanitation hose that has let odor through, or a blocked holding tank vent. Air freshener hides it for a day. Work out which of the three you have by noticing when the smell is strongest, then fix that part.",
+ "md": "## Let the timing tell you\n| When it smells | Most likely |\n| First flush after a week away, rotten eggs | Seawater left in the intake line and bowl |\n| All the time, near a locker or under a berth | Hose that odor passes through |\n| When the head is flushed or the tank is full | Tank vent blocked or undersized |\n| After rain or in a sea | Bilge or shower sump, not the head at all |\n| After pump-out | Deck fitting or its hose |\n## Stale seawater\nSeawater is full of small living things. Shut in a hose for a week in Florida, they die and use up the oxygen, and the result smells of sulfur. The cure is fresh water. Before you leave the boat, run enough fresh water through the bowl to clear the lines. If you are refitting, a freshwater head takes the problem away.\nNever pour household drain cleaner or bleach through a marine head. Both are hard on the seals and valves, and they do not mix safely with other cleaners.\n## Hoses\nSanitation hose does not last forever. Wipe a clean, damp cloth along it, then smell the cloth away from the boat. If the cloth smells, so does the hose, and no treatment will change that. Replace it with proper sanitation hose, keep the runs short and avoid low spots where waste can sit.\n## The vent\nA holding tank needs air. With enough of it, the contents break down with little smell. Starved of it, they do the opposite. Vents block with salt, insects, or overflow from the last time somebody filled the tank too far.\n- Find the vent fitting on the hull side and flush it from outside with a hose.\n- Look for a sag in the vent line that holds water.\n- If there is a filter in the line, change it on schedule.\n## Do not forget the sump\nShower sumps collect hair, soap and warm water in the dark. Lift the lid, clean the strainer and the float, and rinse with fresh water. A good many head smells end right here.\n## Keeping it fresh\n1. Fresh water through each head before the boat is closed up.\n2. Pump out before the tank is full, and rinse it once.\n3. Work the seacocks and valves.\n4. Lids down, fan or dehumidifier on.\n5. A quick look under each head for a weep at the base.\n## The law, briefly\nUntreated sewage may not go over the side in Florida's waters. Inside state waters the overboard valve has to be secured so it cannot be used. Local rules may go further, so ask your marina.\nOur [plumbing and repair team](L:yacht-maintenance-and-repair) can track down an odor and replace hoses, pumps and vents. For boats that sit, sumps and heads belong on the [Standing Overwatch](L:standing-overwatch-program) list.",
+ "faqs": [
+  [
+   "Why does my boat toilet smell like rotten eggs?",
+   "Seawater left in the intake line and bowl goes stale within days, and tiny organisms in it give off a sulfur smell. Run fresh water through the head before you leave the boat."
+  ],
+  [
+   "How do I know if my sanitation hose is bad?",
+   "Rub a clean, damp cloth along the hose and smell the cloth away from the boat. If it picks up an odor, the hose is letting smell through and should be replaced."
+  ],
+  [
+   "Can I put bleach in a marine head?",
+   "It is better not to. Bleach is hard on the rubber and valves in most marine heads, and it is dangerous mixed with other cleaners. Use fresh water and a product made for marine sanitation."
+  ]
+ ],
+ "svc": [
+  [
+   "yacht-maintenance-and-repair",
+   "Maintenance and repair",
+   "Diesel mechanics, ABYC electrical, A/C and refrigeration, shipwright and fiberglass work."
+  ],
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "absentee-owner-yacht-management",
+   "Absentee owners",
+   "Yacht management for owners who live elsewhere. Scheduled visits, washes, dive service, repairs and storm plans in Martin and Palm Beach counties."
+  ]
+ ],
+ "w": 1800,
+ "h": 1200
+}

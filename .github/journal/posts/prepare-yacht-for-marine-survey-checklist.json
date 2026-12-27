@@ -1,0 +1,47 @@
+{
+ "q": "How do I get ready for a survey?",
+ "slug": "prepare-yacht-for-marine-survey-checklist",
+ "title": "Marine Survey Coming Up? How to Get Your Yacht Ready",
+ "h1": "Marine Survey Coming Up? *How to Get Your Yacht Ready*",
+ "short": "Getting ready for a survey",
+ "desc": "An insurance or sale survey goes better on a clean, open, documented yacht. A week-by-week list to get your boat ready, and what not to hide.",
+ "cat": "Ownership",
+ "area": "All areas",
+ "img": "custom-rod-room-sportfish",
+ "alt": "Custom rod and reel storage room aboard a sportfish yacht",
+ "answer": "Give the surveyor a clean, dry, open boat with everything working and the records on the table. Start about a month ahead: fix the small safety items, clear the lockers and the engine room, gather receipts and serial numbers, and test each system yourself. Do not hide a known fault. Surveyors find them, and one hidden problem makes them look harder at everything else.",
+ "md": "## What the surveyor is there to do\nA surveyor records the condition of the boat on one day for an insurer, a lender or a buyer. They are not there to pass or fail her. They look, tap, measure moisture, test what can be tested and write down what they find. The easier you make it, the fairer the report.\n## A month before\n- Read the last survey. Anything still open on it will be found again.\n- Test each system and list what does not work.\n- Replace tired hose clamps, dead bulbs and out-of-date flares.\n- Book the haul-out if there is one, and ask who arranges it.\n- Order parts now. Shipping eats weeks.\n## A week before\n1. Empty the lockers and bilges, so every hatch opens and every hull fitting can be seen.\n2. Clean the engine room. A clean one shows a new leak. A greasy one suggests old ones.\n3. Dry the bilge and see what comes back.\n4. Charge the batteries and run the generator under load.\n5. Wash her. Dirt reads as neglect, fairly or not.\n## On the table\n| Paper | Why it helps |\n| Registration or documentation | Confirms the boat and the hull number |\n| Engine and generator hours and service receipts | Turns a claim into a fact |\n| Oil sample reports | Shows wear over time, not on one day |\n| Bottom, zinc and dive reports | Explains what is found on the hard |\n| Work orders from past repairs | Shows it was done, and by whom |\n| Manuals and wiring drawings | Saves the surveyor an hour |\n## On the day\n- Shore power on, air conditioning running, water in the tanks.\n- Someone aboard who knows where things are and then gives the surveyor room to work.\n- Keys to everything, engine room lights working.\n- Engines cold at the start, if the surveyor wants to see a cold start.\n- If there is a sea trial, a licensed operator, fuel and clean running gear. Growth on the props costs speed, and that goes in the report.\n## Say what you know\nTell the surveyor about the repaired grounding and the stain that comes back. Offer the paperwork with it. A known fault with a repair on file is a line in the report. The same fault found under fresh paint is a different story.\n## Afterward\nRead the recommendations the same day and sort them: safety, soon, someday. Fix the safety items first and keep the proof. If something in the report is wrong, ask politely and send evidence. Surveyors do correct their reports.\n## If you are selling\nPreparation pays most before the listing, not before the survey. We bring boats up to standard ahead of a survey or a sale, with [detailing](L:yacht-detailing), [mechanical and electrical work](L:yacht-maintenance-and-repair) and the records in order. For the selling itself, our sister company, SC Yacht and Ship, can help. On what the records should show, see [service records and resale](L:blog/yacht-service-records-resale).",
+ "faqs": [
+  [
+   "How do I prepare my boat for a marine survey?",
+   "Start a month ahead. Fix small safety items, clear and clean the lockers, bilges and engine room, test every system, and gather registrations, service receipts and the last survey in one folder."
+  ],
+  [
+   "Should I be aboard during the survey?",
+   "For an insurance survey, it helps to have someone there who knows the boat. Answer questions, then give the surveyor room. On a sale, ask your broker what has been arranged with the buyer's side."
+  ],
+  [
+   "Should I tell the surveyor about known problems?",
+   "Yes. They will most likely find them anyway. A known fault with a repair receipt reads well. A hidden one makes the rest of the report harder on you."
+  ]
+ ],
+ "svc": [
+  [
+   "yacht-maintenance-and-repair",
+   "Maintenance and repair",
+   "Diesel mechanics, ABYC electrical, A/C and refrigeration, shipwright and fiberglass work."
+  ],
+  [
+   "yacht-detailing",
+   "Yacht detailing",
+   "Compound, wax and ceramic coating, teak and brightwork, interiors, canvas and isinglass."
+  ],
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ]
+ ],
+ "w": 1390,
+ "h": 913
+}

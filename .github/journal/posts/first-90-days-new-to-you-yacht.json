@@ -1,0 +1,47 @@
+{
+ "q": "I just bought her. What first?",
+ "slug": "first-90-days-new-to-you-yacht",
+ "title": "New to You: The First 90 Days With a Pre-Owned Yacht",
+ "h1": "New to You: *The First 90 Days With a Pre-Owned Yacht*",
+ "short": "First 90 days with a yacht",
+ "desc": "You have closed on a pre-owned yacht. What to do in the first week, month and quarter so the survey list gets finished and nothing surprises you.",
+ "cat": "Ownership",
+ "area": "All areas",
+ "img": "travel-lift-haul-out",
+ "alt": "Yacht in a travel lift during a haul-out",
+ "answer": "In the first week, make her safe and make her yours: seacocks, pumps, batteries, registrations and keys. In the first month, change every fluid and filter so you know their age, and work through the survey's safety items. By day 90 you should have a baseline for each system, a written maintenance calendar and one folder that holds everything.",
+ "md": "## Week one: safe and yours\n- Find and work every seacock. Mark them on a drawing.\n- Test each bilge pump and the high-water alarm with water.\n- Test the batteries and look at the shore power cord and inlet.\n- Check dates on flares, extinguishers, the raft and the EPIRB.\n- Put your name on the EPIRB registration, the radio identity, the insurance and the towing membership.\n- Change the locks and the alarm codes. Previous owners hand keys to more people than they remember.\n## Month one: a clean start\nYou do not know when the oil was changed. You know what you were told. Start your own clock:\n1. Engine, gear and generator oil and filters, with a sample of each sent to a lab.\n2. Fuel filters, and a look in the bowls.\n3. Raw-water impellers. Keep the old ones if they are good.\n4. Coolant, belts, and zincs in the heat exchangers.\n5. Air conditioning strainers and return filters.\n6. A diver's report on the bottom, zincs and running gear.\n## The survey is a to-do list\n| Survey says | Do it |\n| Safety, or before next use | Before you leave the dock |\n| Recommended | Within 90 days |\n| Monitor | On the calendar, with a photo to compare |\n| Cosmetic | When you know the boat |\nSend the insurer proof when you finish what they asked for. An open recommendation is an awkward thing to have on file after a claim.\n## By day 90: know what normal is\nTake her out on a quiet day and write down rpm, speed, load, temperatures and pressures at three speeds. Do it again a month later. Those pages are worth more than any gauge, because they show you change.\nDo the same at the dock: how often the bilge pump runs, what the voltage reads, how long the air conditioning takes to cool her down.\n## One folder\n- Survey, sea trial notes and closing papers.\n- Serial numbers for engines, generator, gears and electronics.\n- Manuals, on paper or on a tablet that lives aboard.\n- Every receipt from today on.\n- Names and numbers for whoever has worked on her.\n## Do not change everything at once\nLive with her for a season before you move the galley or repower. The list you write in the first week is not the list you will have in month six. Spend early money on what keeps the water out and the engines cool.\n## Get help on the first day, not the tenth\nThe first visit from a mechanic, an electrician and a diver costs least when it happens before anything breaks. Our [walk-through](L:standing-overwatch-program) does much of this for you: we record her condition and systems, and we build the logbook and check sheet from it. For what buyers look at when your turn comes to sell, see [service records and resale](L:blog/yacht-service-records-resale).",
+ "faqs": [
+  [
+   "What should I do first after buying a used yacht?",
+   "Make her safe. Work every seacock, test the bilge pumps and alarm with water, check the batteries and shore power, and look at the dates on the safety gear. Then change all fluids and filters so you know their age."
+  ],
+  [
+   "Should I change the oil on a used boat I just bought?",
+   "Yes, on the engines, gears and generator, and send samples to a lab. You start with a known date, and the samples show how each one has been wearing."
+  ],
+  [
+   "How soon do survey recommendations need to be done?",
+   "Do the safety items before the boat is used. Most of the rest within about 90 days. Your insurer may set its own dates, so read the policy letter and send proof when each item is finished."
+  ]
+ ],
+ "svc": [
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "yacht-maintenance-and-repair",
+   "Maintenance and repair",
+   "Diesel mechanics, ABYC electrical, A/C and refrigeration, shipwright and fiberglass work."
+  ],
+  [
+   "marine-diesel-service",
+   "Diesel and generators",
+   "Marine diesel and generator service aboard your yacht in Stuart, Jupiter and Palm Beach: scheduled service, oil sampling, troubleshooting and repowers."
+  ]
+ ],
+ "w": 1536,
+ "h": 2048
+}
