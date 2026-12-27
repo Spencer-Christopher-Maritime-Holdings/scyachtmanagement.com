@@ -890,7 +890,7 @@ def render(p):
 <div class="sisters-top" aria-label="Sister companies">{sisters}</div>
 <button class="menu-btn" aria-label="Open menu" aria-expanded="false">Menu</button>
 </div></div>
-<nav class="mainnav" aria-label="Main"><div class="wrap"><ul>{navhtml}</ul><a class="btn red small" href="{L('contact')}">Request a walk-through</a></div></nav>
+<nav class="mainnav" aria-label="Main"><div class="wrap"><ul>{navhtml}</ul><a class="btn red small" href="{L('contact')}">Request a vessel walk-through</a></div></nav>
 {hero}
 {crumbs}
 <main id="main">
