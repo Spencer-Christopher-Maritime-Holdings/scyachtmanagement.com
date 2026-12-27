@@ -1,3 +1,18 @@
+// Visitor counts (Google Analytics 4). Does nothing until a measurement ID is filled in here.
+var GA_ID='G-F46RB1T1HR';
+function track(n,p){if(window.gtag)gtag('event',n,p||{})}
+(function(){
+  if(!/^G-[A-Z0-9]+$/.test(GA_ID)||navigator.globalPrivacyControl)return;
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+  gtag('js',new Date());
+  gtag('config',GA_ID,{allow_google_signals:false,allow_ad_personalization_signals:false});
+  var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
+    if(h.indexOf('tel:')===0)track('phone_tap');else if(h.indexOf('mailto:')===0)track('email_tap');
+  });
+})();
+
 (function(){
   var btn=document.querySelector('.menu-btn'),nav=document.querySelector('.mainnav');
   if(btn&&nav)btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
@@ -9,9 +24,10 @@
     var ep=f.dataset.endpoint;
     if(ep){
       var bt=f.querySelector('button'),nt=f.querySelector('.note');bt.disabled=true;
-      fetch(ep,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;f.reset();nt.textContent='Thank you. Your request has been sent and we will be in touch.'}).catch(function(){nt.textContent='That did not go through. Please call 772-631-0000 or email info@scyachtmanagement.com.'}).then(function(){bt.disabled=false});
+      fetch(ep,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;track('generate_lead');f.reset();nt.textContent='Thank you. Your request has been sent and we will be in touch.'}).catch(function(){nt.textContent='That did not go through. Please call 772-631-0000 or email info@scyachtmanagement.com.'}).then(function(){bt.disabled=false});
       return}
     var d=new FormData(f),lines=[];d.forEach(function(v,k){if(v)lines.push(k.charAt(0).toUpperCase()+k.slice(1)+': '+v)});
+    track('form_opened_email');
     location.href='mailto:info@scyachtmanagement.com?subject='+encodeURIComponent('Walk-through request: '+(f.vessel.value||f.name.value))+'&body='+encodeURIComponent(lines.join('\n'));
   });
 })();

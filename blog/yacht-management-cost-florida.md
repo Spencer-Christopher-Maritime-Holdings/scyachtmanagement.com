@@ -16,9 +16,9 @@ Source: https://scyachtmanagement.com/blog/yacht-management-cost-florida/
 
 ## How we price it
 
-Our Standing Watch Program is priced by length overall (LOA) and quoted for each vessel after a walk-through, because every yacht's systems and schedule differ. Labor, parts and specialty work outside the program are billed separately and shown on the same monthly statement. Owners who prefer not to enroll can book any service on its own.
+Our Standing Overwatch Program is priced by length overall (LOA) and quoted for each vessel after a walk-through, because every yacht's systems and schedule differ. Labor, parts and specialty work outside the program are billed separately and shown on the same monthly statement. Owners who prefer not to enroll can book any service on its own.
 
-Details are on the [Standing Watch Program](https://scyachtmanagement.com/standing-watch-program/) page.
+Details are on the [Standing Overwatch Program](https://scyachtmanagement.com/standing-overwatch-program/) page.
 
 ## What a management fee normally covers
 
@@ -50,11 +50,11 @@ A lower monthly fee with fewer visits and no written record is a different servi
 
 ### How much does yacht management cost in Stuart, Florida?
 
-Our Standing Watch Program is priced by length overall (LOA) and quoted for each vessel after a walk-through, because every yacht's systems and schedule differ. Labor, parts and specialty work outside the program are billed separately and shown on the same monthly statement. Owners who prefer not to enroll can book any service on its own.
+Our Standing Overwatch Program is priced by length overall (LOA) and quoted for each vessel after a walk-through, because every yacht's systems and schedule differ. Labor, parts and specialty work outside the program are billed separately and shown on the same monthly statement. Owners who prefer not to enroll can book any service on its own.
 
 ### Do I have to enroll in a program, or can I book services one at a time?
 
-Either. Many owners start with a single wash, detail or repair and move to the Standing Watch Program later. Program members get a scheduled visit plan, a vessel check sheet kept aboard and a master logbook kept at our Stuart office.
+Either. Many owners start with a single wash, detail or repair and move to the Standing Overwatch Program later. Program members get a scheduled visit plan, a vessel check sheet kept aboard and a master logbook kept at our Stuart office.
 
 ### How does billing work?
 

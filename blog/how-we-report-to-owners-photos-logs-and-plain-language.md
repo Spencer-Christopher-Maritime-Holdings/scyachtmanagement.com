@@ -27,7 +27,7 @@ Good reporting builds a complete history of the boat. It supports your budget, y
 
 ### What do I receive after a visit?
 
-Before-and-after photos and a short written report for every wash, and a written service record for every repair. Standing Watch vessels also carry a check sheet aboard that our team initials at each visit.
+Before-and-after photos and a short written report for every wash, and a written service record for every repair. Standing Overwatch vessels also carry a check sheet aboard that our team initials at each visit.
 
 ### Will you tell me before doing extra work?
 

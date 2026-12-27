@@ -42,7 +42,7 @@ Docks on the Intracoastal take wakes all day. Summer thunderstorms bring sudden 
 - Extra ball fenders.
 - Canvas and loose gear secured.
 
-That is the work covered by our High Wind Response, described on the [hurricane preparation page](https://scyachtmanagement.com/hurricane-preparation/). Lines, chafe gear and fenders are also checked at every [Standing Watch](https://scyachtmanagement.com/standing-watch-program/) visit.
+That is the work covered by our High Wind Response, described on the [hurricane preparation page](https://scyachtmanagement.com/hurricane-preparation/). Lines, chafe gear and fenders are also checked at every [Standing Overwatch](https://scyachtmanagement.com/standing-overwatch-program/) visit.
 
 ## Questions owners ask
 

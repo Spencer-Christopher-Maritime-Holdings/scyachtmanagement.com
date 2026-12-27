@@ -40,7 +40,7 @@ Source: https://scyachtmanagement.com/blog/absentee-yacht-owner-checklist/
 - A call, with photos and a price, before any work beyond what was agreed.
 - One monthly statement covering program, labor, parts and vendors.
 
-This is the structure of our [Standing Watch Program](https://scyachtmanagement.com/standing-watch-program/): a check sheet aboard that our team initials at each visit, and a master logbook kept at our Stuart office.
+This is the structure of our [Standing Overwatch Program](https://scyachtmanagement.com/standing-overwatch-program/): a check sheet aboard that our team initials at each visit, and a master logbook kept at our Stuart office.
 
 ## Questions owners ask
 
@@ -50,7 +50,7 @@ On a set schedule that both sides agree to, with a wash every two weeks as the m
 
 ### What do I receive after a visit?
 
-Before-and-after photos and a short written report for every wash, and a written service record for every repair. Standing Watch vessels also carry a check sheet aboard that our team initials at each visit.
+Before-and-after photos and a short written report for every wash, and a written service record for every repair. Standing Overwatch vessels also carry a check sheet aboard that our team initials at each visit.
 
 ### What does a yacht management company do?
 

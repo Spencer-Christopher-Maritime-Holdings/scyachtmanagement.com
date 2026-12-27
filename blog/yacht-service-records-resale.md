@@ -35,7 +35,7 @@ Source: https://scyachtmanagement.com/blog/yacht-service-records-resale/
 
 ## How we keep them
 
-Under the [Standing Watch Program](https://scyachtmanagement.com/standing-watch-program/), each vessel has a custom logbook, a check sheet aboard that our team initials at every visit, and a master file at our Stuart office. Receipts and invoices are filed with the vessel record, and the records are available to you for a sale.
+Under the [Standing Overwatch Program](https://scyachtmanagement.com/standing-overwatch-program/), each vessel has a custom logbook, a check sheet aboard that our team initials at every visit, and a master file at our Stuart office. Receipts and invoices are filed with the vessel record, and the records are available to you for a sale.
 
 ## Questions owners ask
 
@@ -49,7 +49,7 @@ The records belong with the vessel and are available to the owner. Under our pro
 
 ### What do I receive after a visit?
 
-Before-and-after photos and a short written report for every wash, and a written service record for every repair. Standing Watch vessels also carry a check sheet aboard that our team initials at each visit.
+Before-and-after photos and a short written report for every wash, and a written service record for every repair. Standing Overwatch vessels also carry a check sheet aboard that our team initials at each visit.
 
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

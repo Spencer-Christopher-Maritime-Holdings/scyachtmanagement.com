@@ -25,7 +25,7 @@ A marina has staff walking the docks every day. A private dock does not. When th
 - Lines, chafe gear, fenders and canvas checked.
 - Anything flagged is photographed, priced and sent to the owner before work starts.
 
-Under our [Standing Watch Program](https://scyachtmanagement.com/standing-watch-program/), each visit is initialed on a check sheet kept aboard and logged at our Stuart office.
+Under our [Standing Overwatch Program](https://scyachtmanagement.com/standing-overwatch-program/), each visit is initialed on a check sheet kept aboard and logged at our Stuart office.
 
 ## The care that goes with it
 
@@ -52,7 +52,7 @@ The owner, or whoever the owner names: a house manager, family office or captain
 
 ### How much does yacht management cost in Stuart, Florida?
 
-Our Standing Watch Program is priced by length overall (LOA) and quoted for each vessel after a walk-through, because every yacht's systems and schedule differ. Labor, parts and specialty work outside the program are billed separately and shown on the same monthly statement. Owners who prefer not to enroll can book any service on its own.
+Our Standing Overwatch Program is priced by length overall (LOA) and quoted for each vessel after a walk-through, because every yacht's systems and schedule differ. Labor, parts and specialty work outside the program are billed separately and shown on the same monthly statement. Owners who prefer not to enroll can book any service on its own.
 
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

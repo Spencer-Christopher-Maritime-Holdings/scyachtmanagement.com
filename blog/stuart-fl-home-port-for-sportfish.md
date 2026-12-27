@@ -30,7 +30,7 @@ Our crews work on custom boats from these builders and many others. The full lis
 
 ## Keeping a boat here when you live elsewhere
 
-Many of the sportfish we look after belong to owners who are away for months. The boat still needs a visit schedule, a wash schedule and a storm plan. That is what our [Standing Watch Program](https://scyachtmanagement.com/standing-watch-program/) is for, and our [Stuart service page](https://scyachtmanagement.com/yacht-management-stuart-fl/) lists where we work.
+Many of the sportfish we look after belong to owners who are away for months. The boat still needs a visit schedule, a wash schedule and a storm plan. That is what our [Standing Overwatch Program](https://scyachtmanagement.com/standing-overwatch-program/) is for, and our [Stuart service page](https://scyachtmanagement.com/yacht-management-stuart-fl/) lists where we work.
 
 ## Questions owners ask
 

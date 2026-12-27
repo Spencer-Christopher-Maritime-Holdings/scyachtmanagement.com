@@ -36,7 +36,7 @@ The season runs roughly from November through April. Many owners are elsewhere f
 
 ## How we handle it
 
-Our [Standing Watch Program](https://scyachtmanagement.com/standing-watch-program/) is priced by length overall and covers scheduled visits, a check sheet aboard and a logbook at our office. Electrical work is done by ABYC-certified electricians, and our detailers are Starke Certified Installers. See our [Palm Beach service page](https://scyachtmanagement.com/yacht-management-palm-beach-fl/) for the areas we cover.
+Our [Standing Overwatch Program](https://scyachtmanagement.com/standing-overwatch-program/) is priced by length overall and covers scheduled visits, a check sheet aboard and a logbook at our office. Electrical work is done by ABYC-certified electricians, and our detailers are Starke Certified Installers. See our [Palm Beach service page](https://scyachtmanagement.com/yacht-management-palm-beach-fl/) for the areas we cover.
 
 ## Questions owners ask
 
@@ -46,7 +46,7 @@ Yes. Palm Beach, North Palm Beach and Palm Beach Gardens are part of our service
 
 ### Do I have to enroll in a program, or can I book services one at a time?
 
-Either. Many owners start with a single wash, detail or repair and move to the Standing Watch Program later. Program members get a scheduled visit plan, a vessel check sheet kept aboard and a master logbook kept at our Stuart office.
+Either. Many owners start with a single wash, detail or repair and move to the Standing Overwatch Program later. Program members get a scheduled visit plan, a vessel check sheet kept aboard and a master logbook kept at our Stuart office.
 
 ### Will you tell me before doing extra work?
 

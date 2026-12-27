@@ -37,7 +37,7 @@ Many owners with a captain still use a management company for the shore side: wa
 
 ## What we provide
 
-USCG-licensed [captains and mates](https://scyachtmanagement.com/captain-and-concierge/) are available by the day, half day or extended day, matched to the tonnage of the vessel. Monthly care is handled through the [Standing Watch Program](https://scyachtmanagement.com/standing-watch-program/).
+USCG-licensed [captains and mates](https://scyachtmanagement.com/captain-and-concierge/) are available by the day, half day or extended day, matched to the tonnage of the vessel. Monthly care is handled through the [Standing Overwatch Program](https://scyachtmanagement.com/standing-overwatch-program/).
 
 ## Questions owners ask
 

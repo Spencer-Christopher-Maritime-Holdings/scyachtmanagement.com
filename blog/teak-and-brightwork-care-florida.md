@@ -48,7 +48,7 @@ No. A pressure washer tears the soft grain out of teak and leaves ridges that ho
 
 ### What do I receive after a visit?
 
-Before-and-after photos and a short written report for every wash, and a written service record for every repair. Standing Watch vessels also carry a check sheet aboard that our team initials at each visit.
+Before-and-after photos and a short written report for every wash, and a written service record for every repair. Standing Overwatch vessels also carry a check sheet aboard that our team initials at each visit.
 
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

@@ -28,7 +28,7 @@ A logbook costs almost nothing to keep. It is the cheapest piece of equipment ab
 
 ### What do I receive after a visit?
 
-Before-and-after photos and a short written report for every wash, and a written service record for every repair. Standing Watch vessels also carry a check sheet aboard that our team initials at each visit.
+Before-and-after photos and a short written report for every wash, and a written service record for every repair. Standing Overwatch vessels also carry a check sheet aboard that our team initials at each visit.
 
 ### Who owns the service records for my yacht?
 
