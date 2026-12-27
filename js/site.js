@@ -6,6 +6,11 @@
   if(f)f.addEventListener('submit',function(e){
     e.preventDefault();
     if(!f.name.value||!f.email.value){f.reportValidity();return}
+    var ep=f.dataset.endpoint;
+    if(ep){
+      var bt=f.querySelector('button'),nt=f.querySelector('.note');bt.disabled=true;
+      fetch(ep,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;f.reset();nt.textContent='Thank you. Your request has been sent and we will be in touch.'}).catch(function(){nt.textContent='That did not go through. Please call 772-631-0000 or email info@scyachtmanagement.com.'}).then(function(){bt.disabled=false});
+      return}
     var d=new FormData(f),lines=[];d.forEach(function(v,k){if(v)lines.push(k.charAt(0).toUpperCase()+k.slice(1)+': '+v)});
     location.href='mailto:info@scyachtmanagement.com?subject='+encodeURIComponent('Walk-through request: '+(f.vessel.value||f.name.value))+'&body='+encodeURIComponent(lines.join('\n'));
   });
