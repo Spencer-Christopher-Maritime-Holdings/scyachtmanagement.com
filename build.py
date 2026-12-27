@@ -688,7 +688,7 @@ page("privacy-policy", "Privacy policy",
 page("shop", "Shop",
  "Shop | Six Bells Chandler House, Stuart FL | SCYM",
  "The ship's store for Spencer Christopher owners is Six Bells Chandler House: yacht outfitting, galley, apparel and gifts in downtown Stuart and online.",
- "The ship's <em>store</em>", "Six Bells Chandler House · Downtown Stuart",
+ "The Ship's Store:<br><em>Six Bells Chandler House<br>Headquartered in Stuart, Florida</em>", "Six Bells Chandler House · Downtown Stuart",
  f"""<section class='band'><div class='wrap split'><div>
 <p class='lead'>Our shop is Six Bells Chandler House, the Cooke family's chandlery in downtown Stuart. Outfitting for the boat, goods for the house and gifts, in the store on South Colorado Avenue and online.</p>
 {ul(["Yacht outfitting and supplies.", "Galley and bar.", "Apparel and accessories.", "Home, bath and body.", "Gifts, including yacht christening gifts.", "Books and games, and goods for the dog aboard."])}
