@@ -1,0 +1,46 @@
+{
+ "slug": "shore-power-cord-safety-yacht",
+ "title": "Shore Power Cords: The Dock Fire Risk Owners Overlook",
+ "h1": "Shore Power Cords: *The Dock Fire Risk Owners Overlook*",
+ "short": "Shore power cords",
+ "desc": "Warm plugs, brown pins and loose connections are how dock fires start. What to look for on a yacht's shore power cord and inlet, and when to stop.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "sportfish-bow-dusk",
+ "alt": "Yacht at rest at dusk",
+ "answer": "Most shore power trouble starts at the plug, not in the cord. A loose or corroded connection makes heat, and the heat makes the connection worse. If a plug or inlet is warm to the touch, brown, pitted or soft, turn the dock breaker off, unplug it and do not use it again until both the cord end and the inlet have been checked.",
+ "md": "## Why it happens\nA boat in summer can draw heavily on shore power day and night: air conditioning, water heater, refrigeration, chargers. All of it passes through a few metal blades. Salt air dulls those blades, the grip loosens, and a poor connection under a steady load gets hot.\n## What to look for\n| What you see or feel | What to do |\n| Plug warm after an hour under load | Breaker off, unplug, have both ends checked |\n| Brown or melted plastic round a blade | Retire the cord end and inspect the inlet |\n| Green or black on the blades | Clean or replace. Corrosion means resistance |\n| Cord end not twisted and locked | Secure it with the threaded ring |\n| Cord lying in the water or across a walkway | Move and support it |\n| Household adapter or cord anywhere in the line | Take it out |\n## Plugging in, in the right order\n1. Turn off the breaker at the pedestal and the main breaker aboard.\n2. Plug into the boat first, then the pedestal. A live end should never be over the water.\n3. Twist, lock and tighten the ring at the boat.\n4. Pedestal breaker on, check polarity and voltage aboard, then the main.\n5. Come back in an hour, with the air conditioning running, and feel both ends.\nUnplug in the reverse order: loads off, breakers off, pedestal end out first.\n## Replace the pair, not the half\nA burned plug has usually damaged the inlet it was plugged into. A new cord on a scorched inlet will burn again. Replace or repair both sides together.\n## If the pedestal breaker trips\nMany newer docks have breakers that sense current leaking to ground. A trip can mean your boat is putting current into the water, which is a danger to swimmers. Do not keep resetting it, and do not use another boat's outlet to get round it. Keep people out of the water by the dock and call a marine electrician.\n## Between visits\n- Look at both cord ends at every visit, and feel them under load.\n- Clean and dry the blades when they dull.\n- Keep the inlet cover shut when it is not in use.\n- Carry a spare cord end that fits.\nShore power is on the check sheet for our [Standing Overwatch](L:standing-overwatch-program) visits, and repairs go to our [ABYC-certified electricians](L:marine-electrical-and-electronics).",
+ "faqs": [
+  [
+   "Is it normal for a shore power plug to feel warm?",
+   "No. A plug that is noticeably warm has a poor connection or is carrying more than it should. Turn off the breaker, unplug it and have the plug and the inlet looked at before you use it again."
+  ],
+  [
+   "Why does my boat trip the dock breaker?",
+   "Many newer docks have breakers that sense current leaking to ground. If yours trips when you plug in, something aboard may be leaking current. Unplug, stay out of the water around the dock and have a marine electrician test the boat."
+  ],
+  [
+   "Which end of the shore power cord do I plug in first?",
+   "The boat end first, then the pedestal, with the breakers off. When you leave, unplug the pedestal first. That way you never handle a live cord end over the water."
+  ]
+ ],
+ "svc": [
+  [
+   "marine-electrical-and-electronics",
+   "Electrical and electronics",
+   "ABYC-certified marine electricians for yachts in Stuart, Jupiter and Palm Beach: shore power, batteries, chargers, bonding, lighting and electronics."
+  ],
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "absentee-owner-yacht-management",
+   "Absentee owners",
+   "Yacht management for owners who live elsewhere. Scheduled visits, washes, dive service, repairs and storm plans in Martin and Palm Beach counties."
+  ]
+ ],
+ "w": 1600,
+ "h": 1065
+}

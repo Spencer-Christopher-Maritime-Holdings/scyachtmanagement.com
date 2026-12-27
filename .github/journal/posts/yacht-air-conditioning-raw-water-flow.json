@@ -1,0 +1,46 @@
+{
+ "slug": "yacht-air-conditioning-raw-water-flow",
+ "title": "Yacht A/C Not Cooling? Check the Raw-Water Flow First",
+ "h1": "Yacht A/C Not Cooling? *Check the Raw-Water Flow First*",
+ "short": "Yacht A/C and raw-water flow",
+ "desc": "Most yacht air conditioning faults in Florida are a water problem. How to check the strainer, seacock, pump and hoses before you pay for parts.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "vip-stateroom",
+ "alt": "Guest stateroom aboard a yacht",
+ "answer": "When a yacht's air conditioning weakens or shuts off with a high-pressure alarm, check the seawater before the compressor. Look over the side for a full, steady stream. If it is weak, work inward: strainer, seacock, pump, hoses. In warm Florida water, growth in the intake or hoses is a common cause and cheap to clear.",
+ "md": "## How the system gets rid of heat\nA marine air conditioner does not blow heat outside the way a house unit does. It moves heat into seawater that is pumped through the unit and back over the side. If too little water moves, the heat has nowhere to go, pressure climbs and the unit shuts itself down.\n## Start outside and work in\n1. **Look over the side.** You want a steady stream. A dribble, or bubbles, is your answer.\n2. **Strainer.** Turn the system off, close the seacock, open the strainer and clear the basket. Check the lid gasket when you close it, since an air leak there stops the pump from priming.\n3. **Seacock and intake.** Open the seacock fully. A plastic bag or a cluster of barnacles outside the hull is a job for the diver.\n4. **Pump.** Running but moving no water usually means it has lost its prime. Hot and silent usually means it has failed.\n5. **Hoses and coils.** If the rest is clear and flow is still weak, growth or scale inside is likely, and the circuit needs descaling.\n## Reading the symptom\n| Symptom | Likely place |\n| All cabins warm, weak stream outside | Strainer, intake, pump, hoses |\n| All cabins warm, good stream outside | Controls, chiller or refrigerant. Call a technician |\n| One cabin warm | That cabin's filter, fan or valve |\n| Cools at night, trips in the afternoon | Flow that is only just enough |\n| Water on the cabin sole | Blocked condensate drain |\n## Why August finds the weak boat\nThe seawater is warmest just when you need the most cooling. A system that managed in March with half its flow will trip in August. Clean it in spring, before you need it.\n## A simple schedule\n- **Every visit:** strainer, stream overboard, a listen to the pump.\n- **Monthly:** return-air filters washed, condensate pans checked.\n- **With each dive:** intake grate cleared.\n- **Spring:** raw-water circuit descaled if flow has dropped.\n- **Aboard:** a spare pump or its service kit, and the right capacitors.\n## What not to do\n- Do not keep resetting a high-pressure alarm. Each trip is hard on the compressor.\n- Do not add refrigerant to a system that trips on high pressure until the water flow has been proven.\n- Do not leave the boat closed up with the system off while you wait for parts. Run dehumidifiers.\nOur [marine A/C and refrigeration technicians](L:marine-air-conditioning-and-refrigeration) work aboard at your dock. If the intake is fouled, the [dive team](L:yacht-bottom-cleaning) can clear it.",
+ "faqs": [
+  [
+   "Why does my boat's air conditioner shut off with a high-pressure alarm?",
+   "Usually because it is not getting enough seawater. A clogged strainer, a closed or fouled seacock, growth in the hoses or a tired raw-water pump are the first things to check, in that order."
+  ],
+  [
+   "How often should a yacht's A/C strainer be cleaned?",
+   "At every visit, and more often in summer or where there is a lot of grass in the water. A strainer can clog within days in the wrong spot."
+  ],
+  [
+   "Should I leave the air conditioning on when the boat is closed up?",
+   "Yes, or run dehumidifiers. A closed boat in Florida grows mold quickly. Whichever you use depends on seawater or drains that can clog, so someone should check it on a schedule."
+  ]
+ ],
+ "svc": [
+  [
+   "marine-air-conditioning-and-refrigeration",
+   "A/C and refrigeration",
+   "Marine air conditioning, chiller, refrigeration and ice maker service aboard yachts in Stuart, Jupiter and Palm Beach. Raw-water flow checked first."
+  ],
+  [
+   "yacht-bottom-cleaning",
+   "Dive and bottom cleaning",
+   "Scheduled hull cleaning, zinc changes and running gear inspection by divers in Stuart, Jupiter and Palm Beach. A written diver report after every dive."
+  ],
+  [
+   "absentee-owner-yacht-management",
+   "Absentee owners",
+   "Yacht management for owners who live elsewhere. Scheduled visits, washes, dive service, repairs and storm plans in Martin and Palm Beach counties."
+  ]
+ ],
+ "w": 1800,
+ "h": 1200
+}

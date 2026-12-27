@@ -1,0 +1,46 @@
+{
+ "slug": "raw-water-impeller-replacement-schedule",
+ "title": "Raw-Water Impellers: Schedule, Warning Signs and Spares",
+ "h1": "Raw-Water Impellers: *Schedule, Warning Signs and Spares*",
+ "short": "Raw-water impellers",
+ "desc": "When to replace a yacht's raw-water impeller in Florida, the signs it is failing, how to find missing blades and which spares to keep aboard.",
+ "cat": "Systems and yard",
+ "area": "All areas",
+ "img": "man-diesel-service",
+ "alt": "Technician servicing a marine diesel engine",
+ "answer": "Replace a yacht's raw-water impeller about once a year, or sooner if the engine maker's book calls for it. Boats that sit need it as much as boats that run, because the rubber blades take a set while the engine is idle. If a blade is missing, find it before you run the engine again. It is usually lodged in the heat exchanger.",
+ "md": "## What it does\nThe impeller is a rubber wheel with flexible blades inside the raw-water pump. It pulls seawater in through the hull, pushes it through the coolers and sends it out with the exhaust. If it stops, the engine starts to overheat within minutes, and so does the rubber exhaust hose behind it.\n## Why boats that sit lose impellers\n- The blades on one side of the pump stay bent while the engine is off. After a few months they keep that shape and pump less.\n- Dry starts tear them. A closed seacock is all it takes.\n- Heat and age harden the rubber even when the hour meter hardly moves.\n## Signs it is going\n| What you notice | What it may mean |\n| Less water than usual from the exhaust | Worn or missing blades, a fouled strainer or intake |\n| More steam than usual at the exhaust | Low water flow |\n| Temperature creeps up at higher speed | The pump cannot keep up |\n| Water weeping under the pump | Shaft seal, not the impeller. Fix it soon |\nCheck the sea strainer and the seacock first. They are quicker to look at and more often the cause.\n## When you open the pump\n1. Close the seacock and tag the ignition key, so nobody starts her dry.\n2. Note which way the blades bend before you pull the old one.\n3. Count the blades. Every missing piece has to be found.\n4. Look for scoring on the cover plate and the wear plate. A grooved plate makes a new impeller pump like an old one.\n5. Lubricate the new impeller with the product the maker supplies, not petroleum grease.\n6. Open the seacock, start her and look over the side for water.\n## Do not forget the others\nThe generator has its own impeller, and it often runs more hours than the main engines. Some air conditioning and washdown pumps have one too.\n## Spares to keep aboard\n- One impeller and cover gasket for each pump, labeled by engine.\n- The puller or tool that fits your pump.\n- Spare cover screws. They are small and they like the bilge.\nOur [diesel mechanics](L:marine-diesel-service) change impellers with the annual service and log the date and hours. If you would like the spares sorted by engine and labeled, ask us when we are next aboard.",
+ "faqs": [
+  [
+   "How often should I change the impeller on my boat?",
+   "About once a year for most yachts in Florida, or at the hours in the engine maker's book if that comes first. Change it by date even if the boat has barely run."
+  ],
+  [
+   "Can I run the engine with a missing impeller blade?",
+   "No. The missing piece travels with the water and usually lodges in a cooler or heat exchanger, where it blocks flow. Find every piece before you start the engine again."
+  ],
+  [
+   "Does the generator have an impeller too?",
+   "Yes, nearly every water-cooled generator does. It should be on the same schedule as the main engines, because generators often run more hours."
+  ]
+ ],
+ "svc": [
+  [
+   "marine-diesel-service",
+   "Diesel and generators",
+   "Marine diesel and generator service aboard your yacht in Stuart, Jupiter and Palm Beach: scheduled service, oil sampling, troubleshooting and repowers."
+  ],
+  [
+   "standing-overwatch-program",
+   "Standing Overwatch Program",
+   "Monthly yacht management with scheduled visits, a check sheet aboard and a logbook ashore."
+  ],
+  [
+   "yacht-maintenance-and-repair",
+   "Maintenance and repair",
+   "Diesel mechanics, ABYC electrical, A/C and refrigeration, shipwright and fiberglass work."
+  ]
+ ],
+ "w": 1800,
+ "h": 1193
+}
