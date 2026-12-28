@@ -25,6 +25,8 @@ SOCIAL = {
     "Instagram": "https://www.instagram.com/spencerchristopheryachtmngment",
     "TikTok": "https://www.tiktok.com/@spencerchristopheryacht",
 }
+# Impact.com site verification, homepage only (Christopher, Dec 27 2026). Do not remove.
+IMPACT_VERIFY = "\n<meta name='impact-site-verification' value='d52359b6-6e6d-403b-8aa2-6c395d58d5ae'>"
 SISTERS = [
     ("SC Yacht and Ship", "Yacht brokerage", "https://scyachtandship.com", "img/scys-burgee.png"),
     ("Six Bells Chandler House", "Chandlery, Stuart", "https://sixbellshouse.com", "img/six-bells-burgee.png"),
@@ -859,7 +861,7 @@ def render(p):
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">{IMPACT_VERIFY if not p['slug'] else ''}
 <title>{p['title']}</title>
 {"<meta name='claude:search' content='Preview of the rebuilt Spencer Christopher Yacht Management website: a navy, red and white yacht management site for Stuart, Florida with service pages, pricing tables, FAQ and contact form.'>" if MODE=="preview" else ""}
 <meta name="description" content="{html.escape(p['desc'], quote=True)}">
