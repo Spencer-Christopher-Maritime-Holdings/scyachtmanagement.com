@@ -54,5 +54,7 @@ The owner, or whoever the owner names: a house manager, family office or captain
 
 Our Standing Overwatch Program is priced by length overall (LOA) and quoted for each vessel after a walk-through, because every yacht's systems and schedule differ. Labor, parts and specialty work outside the program are billed separately and shown on the same monthly statement. Owners who prefer not to enroll can book any service on its own.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

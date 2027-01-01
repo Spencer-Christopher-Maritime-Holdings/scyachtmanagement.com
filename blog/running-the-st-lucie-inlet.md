@@ -49,5 +49,7 @@ Because they are moved often to follow the best water. Steer by the buoys you se
 
 Near high tide, while the flood current is still running, in daylight. The Florida Oceanographic Society names the time around predicted low tide, with an ebb current and high seas, as the most hazardous.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

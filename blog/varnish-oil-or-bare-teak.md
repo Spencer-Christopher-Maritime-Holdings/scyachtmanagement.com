@@ -48,5 +48,7 @@ No. Gray is a thin surface change from the sun. Look for raised grain, open seam
 
 Exposed rails need attention more than once a year here. The rule that matters is to add maintenance coats while the finish is still sound. Once it lifts or shows dark spots, that area has to go back to bare wood.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

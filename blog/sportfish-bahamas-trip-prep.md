@@ -59,5 +59,7 @@ Yes. USCG-licensed captains and mates are available for deliveries, sea trials, 
 
 Every two weeks is our standard for a vessel kept in salt water on the Treasure Coast. Salt, sun and bird traffic break down gelcoat, canvas, vinyl and stainless quickly. Boats used offshore should get a turnover wash after each trip to neutralize salt.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

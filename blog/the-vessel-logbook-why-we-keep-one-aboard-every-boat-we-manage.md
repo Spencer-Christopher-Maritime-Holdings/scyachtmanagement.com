@@ -38,5 +38,7 @@ The records belong with the vessel and are available to the owner. Under our pro
 
 They affect how confidently a buyer can make an offer. A complete, dated service history answers the surveyor's questions and removes reasons to discount. Missing records leave the buyer to assume the work was not done.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

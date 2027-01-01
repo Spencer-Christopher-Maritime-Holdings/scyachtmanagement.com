@@ -49,5 +49,7 @@ No. The captain is responsible for the boat when she is underway. A manager look
 
 The person in command. That is the captain, or the owner when the owner is at the helm. A manager should have no part in that decision and an owner should not press a captain on it.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

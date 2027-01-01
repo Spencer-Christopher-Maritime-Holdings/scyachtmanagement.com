@@ -50,5 +50,7 @@ No. The missing piece travels with the water and usually lodges in a cooler or h
 
 Yes, nearly every water-cooled generator does. It should be on the same schedule as the main engines, because generators often run more hours.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

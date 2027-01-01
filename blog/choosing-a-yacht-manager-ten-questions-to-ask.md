@@ -33,5 +33,7 @@ Yes. Electrical work is done by ABYC-certified marine electricians, including el
 
 Yes. If we find anything problematic or costly during a job, we contact the owner with photos and a price before going further.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

@@ -44,5 +44,7 @@ Every three to five weeks on the Treasure Coast, depending on water temperature 
 
 A maintenance wash is for a boat with light or no use: canvas off, pH-neutral wash, chamois dry, marks removed, vinyl treated, photos taken. A turnover wash adds a full salt neutralizing rinse and cleanup of engine exhaust after offshore use. A heavy detail wash follows a yard period: lockers emptied, inspected and organized, and fine detail work on all exterior items.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

@@ -50,5 +50,7 @@ No. A pressure washer tears the soft grain out of teak and leaves ridges that ho
 
 Before-and-after photos and a short written report for every wash, and a written service record for every repair. Standing Overwatch vessels also carry a check sheet aboard that our team initials at each visit.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

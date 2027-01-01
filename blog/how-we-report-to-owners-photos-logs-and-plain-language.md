@@ -37,5 +37,7 @@ Yes. If we find anything problematic or costly during a job, we contact the owne
 
 Payment is due when the work is complete and is charged to the card on file. Larger projects and detailing jobs are quoted in writing and start with a deposit and your approval. Electronics and special-order parts are paid before they are ordered.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

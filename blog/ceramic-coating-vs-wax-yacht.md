@@ -52,5 +52,7 @@ In South Florida sun, an unprotected gelcoat boat should be waxed about every th
 
 It is worth it when the owner plans to keep the boat, the surface is sound enough to correct, and the boat will be washed with coating-safe products afterwards. Where the boat is about to be sold or the finish needs repair first, wax or a polymer sealant is the better use of money.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

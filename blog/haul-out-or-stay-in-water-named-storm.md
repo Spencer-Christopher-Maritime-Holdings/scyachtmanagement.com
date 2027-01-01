@@ -57,5 +57,7 @@ Hurricane season runs June 1 to November 30. We help owners set a written plan b
 
 Canvas, enclosure panels, cushions, outriggers where possible, antennas that fold, and all loose gear on deck. Anything that catches wind adds load to the lines or becomes debris.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

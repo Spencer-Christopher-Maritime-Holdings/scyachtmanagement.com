@@ -54,5 +54,7 @@ A visual inspection should be part of every scheduled visit, and always before a
 
 A small sample of engine, generator or gear oil is sent to a lab and tested for wear metals, coolant, fuel and dirt. One sample is a snapshot. A series of samples shows a trend and can reveal a developing problem long before it is heard or felt.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

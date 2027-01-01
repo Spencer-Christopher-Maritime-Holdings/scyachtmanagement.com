@@ -48,5 +48,7 @@ A cold-molded boat is built from layers of wood veneer or plywood laminated with
 
 Rinse and chamois weekly to keep salt and dirt off the coating, wash with a pH-balanced, no-wax soap (an SiO2-infused soap helps), and apply a silica spray topper every one to three months. Avoid wash-and-wax soaps, bleach, degreasers, harsh brushes and abrasives; they cloud or break down the coating. We recommend a coating inspection about every 12 months.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

@@ -50,5 +50,7 @@ Many newer docks have breakers that sense current leaking to ground. If yours tr
 
 The boat end first, then the pedestal, with the breakers off. When you leave, unplug the pedestal first. That way you never handle a live cord end over the water.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

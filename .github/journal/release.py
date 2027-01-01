@@ -60,6 +60,9 @@ h1=lambda s:re.sub(r'\*(.+?)\*',r'<em>\1</em>',html.escape(s,quote=False)); plai
 qs=lambda x:[q for q,_ in x["faqs"]]
 def faqs(x):
     return "<section class='band'><div class='wrap narrow'><p class='eyebrow'>Before you call</p><h2>Questions owners ask</h2>"+''.join(f"<details class='qa'><summary>{html.escape(q,quote=False)}</summary><p>{html.escape(FAQ[q],quote=False)}</p></details>" for q in qs(x))+"<p class='more'><a href='/faq/'>All questions and answers →</a></p></div></section>"
+# Owner rule, Dec 31 2026: every journal post carries this note
+NOTE="<p class='note pull'><b>General information only.</b> This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it. <a href='/terms-of-use/'>Terms of use</a></p>"
+NOTE_MD="*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*"
 CTA="""<section class='band cta'><div class='wrap'><p class='eyebrow light'>Next step</p>
 <h2>Start with a <em>walk-through</em></h2>
 <p>We come aboard, note the condition of the vessel and its systems, and send you a written scope with pricing.</p>
@@ -97,6 +100,7 @@ def make_post(x,day):
 <p class='meta'>Published {nice} · {max(2,round(words/220))} minute read · Spencer Christopher Yacht Management</p>
 <div class='answer'><p class='eyebrow'>The short answer</p><p>{inl(x['answer'])}</p></div>
 {md(x['md'])}
+{NOTE}
 </div></section>
 <section class='band alt'><div class='wrap'><p class='eyebrow'>Related services</p><h2>Where this fits in <em>our work</em></h2><div class='cards'>"""+''.join(f"<a class='card' href='/{s}/'><h3>{n}</h3><p>{html.escape(d,quote=False)}</p><span class='go'>Read more →</span></a>" for s,n,d in x['svc'])+"</div></div></section>"
     u=f'{SITE}/{slug}/'
@@ -104,7 +108,7 @@ def make_post(x,day):
     hx=f'<meta property="article:published_time" content="{day}"><meta property="article:section" content="{x["cat"]}"><link rel="alternate" type="text/markdown" href="{SITE}/{slug}.md">'
     shell(slug,x,b+faqs(x)+CTA,[('Home','/'),('Journal','/blog/'),(x['short'],f'/{slug}/')],[art],'article',hx,x['img'],f"{x['cat']} · {x['area']}",x['alt'])
     t=re.sub(r'\(L:([a-z0-9\-/]*)\)',rf'({SITE}/\1/)',x['md']); t=re.sub(r'(?m)^((?!\|).*)\n(\|[^\n]*\|)$',lambda m:m[1]+'\n\n'+m[2]+'\n|'+'---|'*(m[2].count('|')-1),t)
-    wr(slug+'.md',f"# {plain(x['h1'])}\n\nSpencer Christopher Yacht Management · {x['cat']} · {x['area']} · Published {day}\n\nSource: {u}\n\n**The short answer:** {x['answer']}\n\n{t}\n\n## Questions owners ask\n\n"+'\n\n'.join(f'### {q}\n\n{FAQ[q]}' for q in qs(x))+"\n\n---\nSpencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com\n")
+    wr(slug+'.md',f"# {plain(x['h1'])}\n\nSpencer Christopher Yacht Management · {x['cat']} · {x['area']} · Published {day}\n\nSource: {u}\n\n**The short answer:** {x['answer']}\n\n{t}\n\n## Questions owners ask\n\n"+'\n\n'.join(f'### {q}\n\n{FAQ[q]}' for q in qs(x))+"\n\n"+NOTE_MD+"\n\n---\nSpencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com\n")
     h=rd('blog/index.html')
     card=f"<a class='card' href='/{slug}/'>{img(x,'../')}<span class='tagline2'>{x['cat']} · {x['area']}</span><h3>{html.escape(plain(x['h1']),quote=False)}</h3><p>{html.escape(x['desc'],quote=False)}</p><span class='go'>Read →</span></a>"
     k=[m for m in re.finditer(r"<h2 class='cathead'>(.*?)</h2><div class='cards'>",h) if re.sub('<[^>]+>','',m[1]).replace('&amp;','&').strip()==x['cat']]

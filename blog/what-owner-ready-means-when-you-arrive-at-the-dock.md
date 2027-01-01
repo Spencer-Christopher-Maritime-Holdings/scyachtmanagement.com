@@ -43,5 +43,7 @@ Yes. Provisioning and grocery runs before arrival are part of our concierge serv
 
 Yes. USCG-licensed captains and mates are available for deliveries, sea trials, yard runs and owner trips, quoted by the day or half day based on vessel tonnage.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

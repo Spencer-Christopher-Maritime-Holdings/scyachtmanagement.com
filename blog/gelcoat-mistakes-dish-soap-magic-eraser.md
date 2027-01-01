@@ -49,5 +49,7 @@ Only on nonskid and vinyl. On smooth gelcoat it acts like very fine wet sanding:
 
 Not in any meaningful way. A wax-infused soap does not leave a real coat of wax and will not remove oxidation; only compounding and a proper wax or coating do that. On a ceramic-coated boat, wash-and-wax soap is worse than useless: it clogs the coating and dulls its water beading.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

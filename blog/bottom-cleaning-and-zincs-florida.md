@@ -58,5 +58,7 @@ Rapid zinc loss usually means stray electrical current: a fault in the boat's ow
 
 It depends on the paint, how often the boat runs and how the bottom is cleaned. The diver's reports are the best guide: when paint is worn through or growth returns within a couple of weeks, it is time to haul and paint.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

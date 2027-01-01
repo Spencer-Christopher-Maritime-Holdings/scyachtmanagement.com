@@ -54,5 +54,7 @@ No. Ammonia-based glass cleaners haze clear plastic and dry it out. Use a cleane
 
 Light scratches and haze can often be polished out. Deep scratches, yellowing and brittle panels cannot be corrected and should be replaced.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com

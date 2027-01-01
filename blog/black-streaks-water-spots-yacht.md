@@ -48,5 +48,7 @@ When rinse water, rain or salt spray dries on the boat, it leaves mineral or sal
 
 No. Gray streaks are often from acid rain, and scrubbing or compounding only removes the wax around them. They fade in the sun on their own. Keep the surface waxed or coated and leave them alone.
 
+*General information only. This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it.*
+
 ---
 Spencer Christopher Yacht Management, 537 SE Central Parkway, Stuart, FL 34994 · 772-631-0000 · info@scyachtmanagement.com
