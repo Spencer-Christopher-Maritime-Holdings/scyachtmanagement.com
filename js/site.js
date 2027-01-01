@@ -33,3 +33,25 @@
     v.load();io.observe(v);
   });
 })();
+
+(function(){
+  // Accessibility: scrolling tables reachable by keyboard
+  function tables(){document.querySelectorAll('.scroll').forEach(function(t){
+    if(t.scrollWidth>t.clientWidth){t.tabIndex=0;t.setAttribute('role','region');t.setAttribute('aria-label','Table, scrolls sideways')}
+    else{t.removeAttribute('tabindex');t.removeAttribute('role');t.removeAttribute('aria-label')}
+  })}
+  tables();addEventListener('resize',tables);addEventListener('load',tables);
+  // Accessibility: one button pauses and resumes every moving video on the page
+  var hero=document.querySelector('.hero');
+  if(!hero||!hero.querySelector('video')||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+  var off=false,held=[],b=document.createElement('button');
+  b.type='button';b.className='vidctl';b.textContent='Pause videos';
+  function hold(v){if(held.indexOf(v)<0)held.push(v);v.pause()}
+  document.addEventListener('play',function(e){if(off)hold(e.target)},true);
+  b.addEventListener('click',function(){
+    off=!off;b.textContent=off?'Play videos':'Pause videos';
+    if(off)document.querySelectorAll('video').forEach(function(v){if(!v.paused)hold(v)});
+    else held.splice(0).forEach(function(v){var p=v.play();if(p&&p.catch)p.catch(function(){})});
+  });
+  hero.appendChild(b);
+})();

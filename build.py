@@ -849,7 +849,7 @@ def render(p):
                  if not p['slug'] else f"<img src='{R}img/{hi}.webp' srcset='{R}img/{hi}-sm.webp 900w, {R}img/{hi}.webp 1800w' sizes='100vw' alt='{html.escape(halt, quote=True)}' width='{dims(hi)[0]}' height='{dims(hi)[1]}' fetchpriority='high'>")
         hero = f"""<header class='hero'>{media}
 <div class='wrap'><p class='eyebrow light'>{p['eyebrow']}</p><h1>{p['h1']}</h1>
-{"<p class='sub'><b>Yacht management in Stuart, Florida.</b> Specialists in custom sportfish yachts and absentee owners. Washing, detailing, mechanical, electrical and storm preparation for yachts on the Treasure Coast, handled by one company and documented after every visit.</p><p class='btns'><a class='btn red' href='"+L('contact')+"'>Request a walk-through</a> <a class='btn ghost' href='"+L('standing-watch-program')+"'>Standing Watch Program</a></p>" if not p['slug'] else ""}
+{"<p class='sub'><b>Yacht management in Stuart, Florida.</b> Specialists in custom sportfish yachts and absentee owners. Washing, detailing, mechanical, electrical and storm preparation for yachts on the Treasure Coast, handled by one company and documented after every visit.</p><p class='btns'><a class='btn red' href='"+L('contact')+"'>Request a vessel walk-through</a> <a class='btn ghost' href='"+L('standing-watch-program')+"'>Standing Watch Program</a></p>" if not p['slug'] else ""}
 </div></header>"""
     else:
         hero = f"<header class='hero plain'><div class='wrap'><p class='eyebrow light'>{p['eyebrow']}</p><h1>{p['h1']}</h1></div></header>"
