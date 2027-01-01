@@ -261,3 +261,11 @@ a.sisters>*:hover,.sisters a:hover{border-color:var(--red)}
 .foot .sister-row a{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;text-align:left}
 .foot .sister-row img{height:56px;width:auto}
 .foot .sister-row small{opacity:.75}
+
+/* Accessibility (WCAG 2.1 AA): readable text on red and navy, visible focus, video pause control */
+.mainnav a.btn.red{color:#fff}.mainnav a.btn.red:hover{color:var(--red)}
+.band.navy p a:not(.btn),.spec-grid p a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.social h2 em{color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:6px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.scroll:focus-visible{outline:3px solid var(--navy);outline-offset:2px;box-shadow:0 0 0 2px #fff,0 0 0 7px #fff}
+.vidctl{position:absolute;right:16px;bottom:16px;z-index:3;background:rgba(10,33,71,.85);color:#fff;border:1px solid #fff;padding:10px 14px;font:700 12px Montserrat,sans-serif;letter-spacing:.06em;cursor:pointer}
+.vidctl:hover{background:#fff;color:var(--navy)}
