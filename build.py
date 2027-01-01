@@ -658,7 +658,7 @@ page("contact", "Contact",
  f"""
 <section class='band'><div class='wrap split'>
 <div><h2>Office</h2>
-<p><b>{BIZ['name']}</b><br>Established in 2009<br>{BIZ['street']}<br>{BIZ['city']}, {BIZ['region']} {BIZ['zip']}</p>
+<p><b>{BIZ['name']}</b><br>Established in 2009<br>Licensed and insured<br>{BIZ['street']}<br>{BIZ['city']}, {BIZ['region']} {BIZ['zip']}</p>
 <p>Main line: <a href='tel:{BIZ['tel']}'>{BIZ['phone']}</a><br>Email: <a href='mailto:{BIZ['email']}'>{BIZ['email']}</a><br>Detailing and wash: <a href='tel:+17722564227'>{BIZ['detail_phone']}</a></p>
 <p>Hours: {BIZ['hours']}</p>
 <p><a class='btn ghost dark' href='https://www.google.com/maps/search/?api=1&query=537+SE+Central+Parkway+Stuart+FL+34994' rel='noopener'>Get directions</a></p>
@@ -685,6 +685,16 @@ page("privacy-policy", "Privacy policy",
 <p>{BIZ['name']}, a division of {BIZ['legal']}, collects the information you send us through this site or by email or phone (name, contact details, vessel details and service requests) so that we can respond and provide service.</p>
 {ul(["We do not sell personal information.", "We share information only with vendors and yards needed to carry out work you request, or when required by law.", "This site uses no advertising trackers. Our hosting provider may keep standard server logs.", f"To review or delete your information, email <a href='mailto:{BIZ['email']}'>{BIZ['email']}</a>."])}
 </div></section>""")
+
+page('terms-of-use', 'Terms of use', 'Terms of Use | Spencer Christopher Yacht Management',
+ 'The terms for using scyachtmanagement.com: general information, quotes and service agreements, photographs, reviews, links and Florida law.',
+ 'Terms of Use, Spencer Christopher <em>Yacht Management</em>', 'Updated December 31, 2026',
+ "\n<section class='band'><div class='wrap narrow prose'>\n<p>These terms cover your use of scyachtmanagement.com, the website of Spencer Christopher Yacht Management, a division of Spencer Christopher Maritime Holdings Inc. (“we”, “us”). If you do not agree with them, please do not use the site.</p>\n<h2>General information only</h2>\n<p>The pages, journal articles, checklists and guides on this site are general information. They are not professional, legal, insurance or safety advice, and they are not a survey or an inspection of your vessel. Boats, equipment, conditions and local rules differ. Follow the manufacturer's instructions and ask a qualified marine professional before you act on anything you read here. The person in command remains responsible for the vessel and everyone aboard.</p>\n<h2>Services and quotes</h2>\n<p>Nothing on this site is a quote or an offer that binds either of us. Sending a request, calling or emailing does not enroll you in a program or create a service agreement. Work we do aboard your vessel is covered by the written scope or agreement for that work. If that document and these terms differ, that document applies.</p>\n<h2>Urgent matters</h2>\n<p>Do not use this website or email for an emergency. If people are in danger on the water, call the U.S. Coast Guard on VHF channel 16 or dial 911.</p>\n<h2>Our content</h2>\n<p>The text, photographs, video, logos and burgees on this site belong to us, our sister companies or the people who let us use them. You may read, print and share links to these pages for your own use. Please ask before you copy or publish them for a business purpose.</p>\n<h2>Owner reviews</h2>\n<p>Reviews are quoted from public listings and give each owner's own experience. They do not promise the same result on another vessel.</p>\n<h2>Other websites</h2>\n<p>We link to our sister companies, suppliers and other sites. Each has its own terms and privacy policy, and we are not responsible for what outside sites publish. Purchases at Six Bells Chandler House are made under that store's terms.</p>\n<h2>Accuracy and responsibility</h2>\n<p>We work to keep this site correct and available, but we provide it as it is and do not promise that it is free of errors or interruptions. To the extent the law allows, we are not responsible for losses that come from relying on the general information here or from being unable to use the site. Nothing in these terms limits a right or responsibility that cannot be limited by law.</p>\n<h2>Privacy and accessibility</h2>\n<p>Our <a href='/privacy-policy/'>privacy policy</a> explains what we collect. Our <a href='/accessibility/'>accessibility statement</a> explains how to get help if any part of this site is hard to use.</p>\n<h2>Florida law and changes</h2>\n<p>Florida law applies to these terms. We may update them, and the date at the top of this page shows the latest version.</p>\n<h2>Questions</h2>\n<p>Call <a href='tel:+17726310000'>772-631-0000</a>, email <a href='mailto:info@scyachtmanagement.com'>info@scyachtmanagement.com</a> or write to 537 SE Central Parkway, Stuart, FL 34994.</p>\n</div></section>")
+
+page('accessibility', 'Accessibility statement', 'Accessibility Statement | Spencer Christopher Yacht Management',
+ 'How Spencer Christopher Yacht Management works to keep this website usable for everyone, and how to get help by phone or email.',
+ 'Accessibility Statement, Spencer Christopher <em>Yacht Management</em>', 'Updated December 31, 2026',
+ "\n<section class='band'><div class='wrap narrow prose'>\n<p class='lead'>We want every owner, captain and guest to be able to use this website, including people who use a screen reader, a keyboard or other assistive technology.</p>\n<h2>What we aim for</h2>\n<p>We use the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA, as our goal. We ran automated checks on the site's pages on December 31, 2026, on desktop and phone layouts, and corrected the problems they found. Automated checks do not catch everything, and we keep working on the site.</p>\n<h2>What is in place</h2>\n<ul class='ticks'><li>Text and button colors chosen for readable contrast.</li><li>Menus, forms and wide tables that work from a keyboard, with a visible outline on the item in use.</li><li>A link at the top of each page that skips to the main content.</li><li>Written descriptions on photographs.</li><li>A pause button on pages that open with video, and no moving video for visitors whose device is set to reduce motion.</li></ul>\n<h2>Known limits</h2>\n<p>The map on our contact page comes from Google, and we do not control how it works. Our address is written out beside it. Pages on other websites that we link to are outside our control.</p>\n<h2>Tell us if something does not work</h2>\n<p>If any part of this site is hard to use, call <a href='tel:+17726310000'>772-631-0000</a> or email <a href='mailto:info@scyachtmanagement.com'>info@scyachtmanagement.com</a>. Tell us the page and what happened. We will help you directly by phone or email with the information or service you need, and use what you tell us to correct the page.</p>\n<p>Our office is at 537 SE Central Parkway, Stuart, FL 34994, and is open Monday to Friday, 9:00 am to 5:00 pm.</p>\n</div></section>")
 
 # ---- SHOP (checkout stays on sixbellshouse.com)
 page("shop", "Shop",
@@ -723,6 +733,7 @@ for _p in POSTS:
 <p class='meta'>Updated {date.fromisoformat(POST_DATE).strftime('%B %-d, %Y')} · {max(2, round(_words / 200))} minute read · {_by}{BIZ['name']}</p>
 {_ans}
 {_body}
+<p class='note pull'><b>General information only.</b> This article is not professional, legal or safety advice for your vessel. Boats, equipment, conditions and local rules differ, so follow the manufacturer's instructions and ask a qualified marine professional before you act on it. <a href='/terms-of-use/'>Terms of use</a></p>
 </div></section>
 <section class='band alt'><div class='wrap'><p class='eyebrow'>Related services</p><h2>Where this fits in <em>our work</em></h2><div class='cards'>{_rel}</div></div></section>"""
      + faq_block(_p["faqs"])
@@ -899,9 +910,9 @@ def render(p):
 {body}
 </main>
 <footer class="foot"><div class="wrap cols">
-<div><img src="{R}img/scym-burgee.png" alt="" width="91" height="64"><p><b>{BIZ['name']}</b><br>Established in 2009<br>{BIZ['street']}<br>{BIZ['city']}, {BIZ['region']} {BIZ['zip']}<br><a href="tel:{BIZ['tel']}">{BIZ['phone']}</a><br><a href="mailto:{BIZ['email']}">{BIZ['email']}</a><br>{BIZ['hours']}</p></div>
+<div><img src="{R}img/scym-burgee.png" alt="" width="91" height="64"><p><b>{BIZ['name']}</b><br>Established in 2009<br>Licensed and insured<br>{BIZ['street']}<br>{BIZ['city']}, {BIZ['region']} {BIZ['zip']}<br><a href="tel:{BIZ['tel']}">{BIZ['phone']}</a><br><a href="mailto:{BIZ['email']}">{BIZ['email']}</a><br>{BIZ['hours']}</p></div>
 <div><p class="fh">Services</p><ul>{footer_svc}</ul></div>
-<div><p class="fh">Company</p><ul><li><a href="{L('about')}">About us</a></li><li><a href="{L('service-areas')}">Service areas</a></li><li><a href="{L('yacht-care-guide')}">Yacht care guide</a></li><li><a href="{L('blog')}">Journal</a></li><li><a href="{L('faq')}">FAQ</a></li><li><a href="{L('shop')}">Shop</a></li><li><a href="{L('contact')}">Contact</a></li><li><a href="{L('privacy-policy')}">Privacy policy</a></li></ul></div>
+<div><p class="fh">Company</p><ul><li><a href="{L('about')}">About us</a></li><li><a href="{L('service-areas')}">Service areas</a></li><li><a href="{L('yacht-care-guide')}">Yacht care guide</a></li><li><a href="{L('blog')}">Journal</a></li><li><a href="{L('faq')}">FAQ</a></li><li><a href="{L('shop')}">Shop</a></li><li><a href="{L('contact')}">Contact</a></li><li><a href="{L('privacy-policy')}">Privacy policy</a></li><li><a href="{L('terms-of-use')}">Terms of use</a></li><li><a href="{L('accessibility')}">Accessibility</a></li></ul></div>
 <div><img class="vob" src="{R}img/veteran-owned-business.png" alt="Veteran Owned Business" width="90" height="119" loading="lazy"><p class="fh">Shop</p><ul><li><a href="{L('shop')}">Six Bells Chandler House</a></li></ul><p class="fh">Sister companies</p><ul><li><a href="https://scyachtandship.com" rel="noopener">SC Yacht and Ship — brokerage</a></li><li><a href="https://sixbellshouse.com" rel="noopener">Six Bells Chandler House — chandlery</a></li></ul><p class="fh">Follow</p><p>{social}</p></div>
 </div><div class="wrap tagline">One call, we handle it all.</div><div class="wrap legal">© {date.today().year} {BIZ['name']}, a division of {BIZ['legal']}. Stuart, Florida.</div></footer>
 <script src="{R}js/site.js" defer></script>
@@ -941,7 +952,7 @@ _i = llms.index("## Pages")
 llms[_i:_i] = ["Key facts:", ""] + [f"- {q} {a}" for q, a in FAQ_ALL] + [""]
 open(f"{OUT}/llms.txt", "w").write("\n".join(llms) + "\n")
 OLD_URLS = {
-    "about-us": "about/", "contact-us": "contact/", "terms-and-conditions": "privacy-policy/",
+    "about-us": "about/", "contact-us": "contact/", "terms-and-conditions": "terms-of-use/",
     "photo-gallery": "", "christopher-cooke-bio": "about/", "yacht-maintenance": "yacht-maintenance-and-repair/",
     "yacht-and-ship-brokerage": "", "yacht-sales": "", "testimonials": "about/", "services": "", "blog": "blog/",
     "f": "blog/", "f/bumpers-are-on-cars-fenders-are-on-yachts": "blog/fenders-dock-lines-chafe/",
@@ -972,5 +983,5 @@ if MODE == "prod":
     open(f"{OUT}/_redirects", "w").write("\n".join([
         "/yacht-maintenance /yacht-maintenance-and-repair/ 301", "/yacht-detailing /yacht-detailing/ 301",
         "/yacht-and-ship-brokerage / 301", "/photo-gallery / 301", "/testimonials /about/ 301",
-        "/contact-us /contact/ 301", "/about-us /about/ 301", "/terms-and-conditions /privacy-policy/ 301", "/m/* / 301"]) + "\n")
+        "/contact-us /contact/ 301", "/about-us /about/ 301", "/terms-and-conditions /terms-of-use/ 301", "/m/* / 301"]) + "\n")
 print("built", OUT, len(PAGES), "pages")
